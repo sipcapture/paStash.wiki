@@ -1,0 +1,13 @@
+```
+input {
+  esl {
+    host => "127.0.0.1"
+    port => 8021
+    pass => "ClueCon"
+  }
+}
+
+output {
+  stdout {}
+}
+```
