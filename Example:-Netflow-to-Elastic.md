@@ -1,10 +1,3 @@
-The following pipeline provides:
-* INPUT: 
-  * NetFlowv9 socket
-* FILTER: 
-  * JSON Field parser
-* OUTPUT: 
-  * Elasticsearch Bulk
 
 ```
 input {
