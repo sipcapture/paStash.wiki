@@ -64,7 +64,7 @@ output {
             "mapping": {
               "type": "geo_point"
             },
-            "match" : "geopoint"
+            "match" : "*_lonlat"
           }
        }, {
           "ip_fields" : {
