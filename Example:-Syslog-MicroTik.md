@@ -71,7 +71,8 @@ output {
             "mapping" : {
               "type" : "ip"
             },
-            "match" : ["srcip", "dstip"]
+	    "match_pattern": "regex",
+            "match" : "srcip|dstip"
           }
         }, {
           "string_fields" : {
@@ -86,9 +87,10 @@ output {
              }
        } ],       
 	 "properties" : {
-		 "@version": { "type": "string", "index": "not_analyzed" },
+		 "@version": { "type": "string", "index": "not_analyzed" }
        }
     }
   }
 }
+
 ```
