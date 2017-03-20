@@ -15,12 +15,33 @@ filter {
 
   if [type] == "mikrotik" {
     grok  {
+           extra_patterns_file => 'lib/patterns/grok/microtik'
 	   match => "%{MIKROTIKFWALL}"
+    	 #  match        => ["%{SYSLOGHOST:logsource} %{DATA:action}: in:%{DATA:in}(%{DATA:in_if}) out:%{DATA:out}(%{GREEDYDATA:in_if}), src-mac %{MAC:srcmac}, proto %{GREEDYDATA:tcptype}, %{IP:srcip}:%{POSINT:srcport}->%{IP:dstip}:%{POSINT:dstport}, len %{NUMBER:len}"]
            add_tags	 => "microtik"
     	   add_field => { "parsed" => "true" }
     }
   }
+
+  if "_grokparsefailure" in [tags] { 
+    grok  {
+	   match => "%{MIKROTIKFWNOP}"
+    	#   match        => ["%{SYSLOGHOST:logsource} %{DATA:action}: in:%{DATA:in}(%{DATA:in_if}) out:%{DATA:out}(%{GREEDYDATA:in_if}), src-mac %{MAC:srcmac}, proto %{DATA:tcptype}(%{GREEDYDATA:proto_ext}), %{IP:srcip}->%{IP:dstip}, len %{NUMBER:len}"]
+           remove_tags	 => "_grokparsefailure"
+           add_tags	 => "microtik"
+    	   add_field => { "parsed" => "true" }
+    }
+  }
+
+  geoip { 
+    field => srcip
+  }
+  geoip { 
+    field => dstip 
+  }
+
 }
+
 
 
 output {
