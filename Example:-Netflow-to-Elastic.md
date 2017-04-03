@@ -7,7 +7,22 @@ input {
 }
 
 filter {
-    json_fields {}
+  json_fields {}
+}
+
+filter {
+  ipproto {
+    source_field => protocol
+    target_field => "protocol_name"
+  }
+
+  geoip {
+     field => ipv4_src_addr
+  }
+  geoip {
+     field => ipv4_dst_addr
+  }
+
 }
 
 output {
