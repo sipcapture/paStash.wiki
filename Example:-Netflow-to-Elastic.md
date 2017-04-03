@@ -7,10 +7,6 @@ input {
 }
 
 filter {
-  json_fields {}
-}
-
-filter {
   ipproto {
     source_field => protocol
     target_field => "protocol_name"
