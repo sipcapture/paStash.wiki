@@ -82,4 +82,4 @@ output {
 
 ## Experiment
 
-Results from this example can be synthetically replicated using [faJanus](https://github.com/lmangani/fajanus.js), a dumb Janus Event simulator for CI and testing.
+Results from this example can be replicated using the latest Janus Gateways, or simulated using [faJanus](https://github.com/lmangani/fajanus.js), a very dumb Janus Event simulator for CI.
