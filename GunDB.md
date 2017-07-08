@@ -2,6 +2,8 @@
 
 PaStash-gun branch integrates an experimental **Gun** filter example for read/writing of variables for inline, distributed pairing. In this example, we're going to use the filter to extract and inject _"al dente"_ fields across different event types from our beloved [Janus Gateway](https://github.com/meetecho/janus-gateway)
 
+<img src="http://kitchenjournals.com/wp-content/uploads/2017/01/kj_Parmigiano-Reggiano_007.jpg" width="200"/>
+
 #### Example: ParmiJanus (Pastash + Janus)
 ```
 input {
