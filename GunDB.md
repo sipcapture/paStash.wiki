@@ -1,8 +1,8 @@
 [Gun](https://github.com/amark/gun) is a realtime, distributed, offline-first, graph database engine supporting 20M+ ops/sec in just ~9KB gzipped.
 
-PaStash integrates an experimental **Gun** filter example for read/writing of variables for inline, distributed pairing.
+PaStash integrates an experimental **Gun** filter example for read/writing of variables for inline, distributed pairing. In this example, we're going to use the filter to extract and inject _"al dente"_ fields across different event types from our beloved [Janus Gateway](https://github.com/meetecho/janus-gateway)
 
-#### Example: Janus Gateway
+#### Example: PaStash Recipe
 ```
 input {
  http {
@@ -79,3 +79,4 @@ output {
   }
 }
 ```
+
