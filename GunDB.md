@@ -80,3 +80,6 @@ output {
 }
 ```
 
+## Experiment
+
+Results from this example can be synthetically replicated using [faJanus](https://github.com/lmangani/fajanus.js), a dumb Janus Event simulator for CI and testing.
