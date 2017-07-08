@@ -43,7 +43,9 @@ output {
  }
 }
 ```
-
+### Relational Flow:
+In our example, "opaque_id" from even type 2 is leaked into even type 32 for correlation purposes:
+<img src="http://i.imgur.com/7g9Tb0s.png?1" />
 
 ### Output Sample:
 ```
