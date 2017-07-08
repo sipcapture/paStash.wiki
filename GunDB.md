@@ -44,7 +44,7 @@ output {
 }
 ```
 ### Relational Flow:
-In our example, "opaque_id" from even type 2 is leaked into even type 32 for correlation purposes:
+In our example, _"opaque_id"_ from Type 2 is leaked into Type 32 as a join-correlation vector:
 <img src="http://i.imgur.com/7g9Tb0s.png?1" />
 
 ### Output Sample:
