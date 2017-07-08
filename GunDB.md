@@ -21,7 +21,7 @@ filter{
  }
  if [type] == 32 {
   gun_read{
-     target_field => janus
+     target_field => correlation
      field => session_id
      source => event.opaque_id
    }
@@ -39,5 +39,43 @@ output {
    basic_auth_user => janus
    basic_auth_password => parmijanus
  }
+}
+```
+
+
+### Output Sample:
+```
+{
+  "_index": "janus-2017.07.08",
+  "_type": "event",
+  "_id": "AV0jF1O4s0iKvk_zTSM6",
+  "_score": null,
+  "_source": {
+    "type": 32,
+    "timestamp": 1499105804472714,
+    "session_id": "715597540605813",
+    "handle_id": 8796940787397620,
+    "event": {
+      "media": "video",
+      "base": 90000,
+      "lsr": 143368072,
+      "lost": 26,
+      "lost-by-remote": 0,
+      "jitter-local": 565,
+      "jitter-remote": 0,
+      "packets-received": 100,
+      "packets-sent": 0,
+      "bytes-received": 78159,
+      "bytes-sent": 0,
+      "nacks-received": 0,
+      "nacks-sent": 30
+    },
+    "@timestamp": "2017-07-08T16:45:17.384Z",
+    "host": "localhost",
+    "@version": "1",
+    "correlation": {
+          "event.opaque_id": "videoroomtest-MamUvDmUymu84N_"
+    }
+  }
 }
 ```
