@@ -1,6 +1,8 @@
 [Gun](https://github.com/amark/gun) is a _"new school"_ realtime, distributed, offline-first, graph database.
 
-PaStash-gun branch integrates an experimental **Gun** filter example for read/writing of variables for inline, distributed pairing. In this example, we're going to use the filter to extract and inject _"al dente"_ fields across different event types from our beloved [Janus Gateway](https://github.com/meetecho/janus-gateway)
+PaStash-gun branch integrates an experimental **Gun** filter example for read/writing of even properties for inline distributed pairing and injection of _"realtime"_ correlation vectors.
+
+In this basic example, we're going to use a pair of filters to extract and inject _"al dente"_ fields across different event types from our beloved [Janus WebRTC Gateway](https://github.com/meetecho/janus-gateway)
 
 <img src="http://kitchenjournals.com/wp-content/uploads/2017/01/kj_Parmigiano-Reggiano_007.jpg" width="200"/>
 
