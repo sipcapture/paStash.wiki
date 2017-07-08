@@ -77,9 +77,7 @@ In our example, _"opaque_id"_ from Type 2 is leaked into Type 32 as a join-corre
     "@timestamp": "2017-07-08T16:45:17.384Z",
     "host": "localhost",
     "@version": "1",
-    "correlation": {
-          "event.opaque_id": "videoroomtest-MamUvDmUymu84N_"
-    }
+    "correlation": "videoroomtest-MamUvDmUymu84N_"
   }
 }
 ```
