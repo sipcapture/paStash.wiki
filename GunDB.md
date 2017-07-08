@@ -49,7 +49,28 @@ output {
 In our example, _"opaque_id"_ from Type 2 is leaked into Type 32 as a join-correlation vector:
 <img src="http://i.imgur.com/7g9Tb0s.png?1" />
 
-### Output Sample:
+### Output Samples
+#### Extraction from TYPE 2
+```
+{
+  "_index": "fajanus-2017.07.08",
+  "_type": "event",
+  "_id": "AV0jV0h0s0iKvk_zTTRx",
+  "_score": null,
+  "_source": {
+    "type": 2,
+    "timestamp": 1499105804472212,
+    "session_id": "715597540605813",
+    "handle_id": 8796940787397620,
+    "event": {
+      "name": "attached",
+      "plugin": "janus.plugin.videoroom",
+      "opaque_id": "videoroomtest-Bayxq7G6VdhD783"
+    }
+  }
+}
+```
+#### Injection to TYPE 32
 ```
 {
   "_index": "janus-2017.07.08",
@@ -75,10 +96,7 @@ In our example, _"opaque_id"_ from Type 2 is leaked into Type 32 as a join-corre
       "bytes-sent": 0,
       "nacks-received": 0,
       "nacks-sent": 30
-    },
-    "@timestamp": "2017-07-08T16:45:17.384Z",
-    "host": "localhost",
-    "@version": "1",
+    }
     "correlation": "videoroomtest-MamUvDmUymu84N_"
   }
 }
