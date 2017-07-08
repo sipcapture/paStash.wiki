@@ -1,6 +1,6 @@
-# GunDB
+[Gun](https://github.com/amark/gun) is a realtime, distributed, offline-first, graph database engine supporting 20M+ ops/sec in just ~9KB gzipped.
 
-Gun filter example for read/writing of variables for inline, distributed pairing.
+PaStash integrates an experimental **Gun** filter example for read/writing of variables for inline, distributed pairing.
 
 #### Example: Janus Gateway
 ```
