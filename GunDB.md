@@ -52,6 +52,13 @@ In our example, _"opaque_id"_ from Type 2 is leaked into Type 32 as a join-corre
 ### Output Samples
 #### Extraction from TYPE 2
 ```
+  gun_write{
+    field => session_id
+    source => event.opaque_id
+  }
+
+```
+```
 {
   "_index": "fajanus-2017.07.08",
   "_type": "event",
@@ -71,6 +78,14 @@ In our example, _"opaque_id"_ from Type 2 is leaked into Type 32 as a join-corre
 }
 ```
 #### Injection to TYPE 32
+```
+  gun_read{
+     target_field => correlation
+     field => session_id
+     source => event.opaque_id
+   }
+
+```
 ```
 {
   "_index": "janus-2017.07.08",
