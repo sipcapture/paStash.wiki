@@ -72,7 +72,7 @@ In our example, _"opaque_id"_ from Type 2 is leaked into Type 32 as a join-corre
     "event": {
       "name": "attached",
       "plugin": "janus.plugin.videoroom",
-      "opaque_id": "videoroomtest-Bayxq7G6VdhD783"
+      "opaque_id": "videoroomtest-MamUvDmUymu84N_"
     }
   }
 }
