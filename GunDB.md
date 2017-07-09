@@ -18,7 +18,6 @@ input {
 filter{
  if [type] == 2 {
   gun_write{
-    write => true
     field => session_id
     source => event.opaque_id
   }
