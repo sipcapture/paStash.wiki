@@ -121,3 +121,41 @@ In our example, _"opaque_id"_ from Type 2 is leaked into Type 32 as a join-corre
 ## Experiment
 
 Results from this example can be replicated using the latest Janus Gateways, or simulated using [faJanus](https://github.com/lmangani/fajanus.js), a very dumb Janus Event simulator for CI.
+
+#### Janus Mapping
+```
+
+PUT _template/janus
+{
+  "template": "janus*",
+  "settings": {
+    "number_of_shards": 1
+  },
+  "mappings": {
+    "_default_": {
+      "_all": {
+        "enabled": false
+      },
+      "dynamic_templates": [
+        {
+          "strings": {
+            "match_mapping_type": "string",
+            "mapping": {
+              "type": "string",
+              "index": "analyzed",
+              "omit_norms": true,
+              "fields": {
+                "raw": {
+                  "type": "string",
+                  "index": "not_analyzed",
+                  "ignore_above": 256
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
+```
