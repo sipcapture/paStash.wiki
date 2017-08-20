@@ -1,6 +1,13 @@
 ## SONUS Logs
 This example recipe will (attempt) conversion of Sonus SBC logs back into SIP HEP types, shipped to a HEP Capture Server, for use cases where encrypted communication is unavailable off-the-wire.
 
+### Dependencies
+paStash needs the following additional modules installed before execution:
+```
+npm install oniguruma
+```
+
+## Recipe
 ```
 input {
   file {
