@@ -1,10 +1,10 @@
 ## AVAYA Logs
 This example recipe will (attempt) conversion of Avaya logs back into SIP HEP types, shipped to a HEP Capture Server, for use cases where encrypted communication is unavailable off-the-wire.
 
-### Status
+##### Status
 * Alpha Stage: testing required
 
-### Dependencies
+#### Dependencies
 paStash needs the optional ```filter_app_avaya``` module installed in order to use this recipe.
 
 ## Recipe
