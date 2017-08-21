@@ -8,16 +8,15 @@ input {
 
 filter {
   ipproto {
-     source_field => protocol
-     target_field => "protocol_name"
+    source_field => protocol
+    target_field => "protocol_name"
   }
   geoip {
-     field => ipv4_src_addr
+    field => ipv4_src_addr
   }
   geoip {
-     field => ipv4_dst_addr
+    field => ipv4_dst_addr
   }
-
 }
 
 output {
