@@ -5,7 +5,12 @@ This example recipe will (attempt) conversion of Avaya logs back into SIP HEP ty
 * Alpha Stage: testing required
 
 #### Dependencies
-paStash needs the optional ```filter_app_avaya``` module installed in order to use this recipe.
+paStash needs the optional ```filter_app_avaya``` and ```moment``` modules installed in order to use this recipe.
+```
+# cd paStash/
+# npm install
+# npm install moment
+```
 
 ## Recipe
 ```
