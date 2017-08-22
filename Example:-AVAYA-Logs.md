@@ -1,5 +1,5 @@
 ## AVAYA Logs
-This example recipe will convert Avaya Application logs to SIP/HEP-JSON format, shipped to a HEP Capture Server via ```output_hep``` module, and designed for cases where encrypted communication is unavailable off-the-wire.
+This example recipe will convert Avaya SM Application logs to SIP/HEP-JSON format, shipped to a HEP Capture Server via ```output_hep``` module, and designed for cases where encrypted communication is unavailable off-the-wire.
 
 ##### Status
 * Working Alpha: testers welcome!
