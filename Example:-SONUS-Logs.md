@@ -1,5 +1,5 @@
 ## SONUS Logs
-This example recipe will (attempt) conversion of Sonus SBC logs back into SIP HEP types, shipped to a HEP Capture Server, for use cases where encrypted communication is unavailable off-the-wire.
+This example recipe parse, reassemble and convert Sonus SBC logs back into IP/SIP/HEP types, shipped to a HEP Capture Server such as HOMER, for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
 
 ### Dependencies
 paStash needs the following additional modules installed before execution:
