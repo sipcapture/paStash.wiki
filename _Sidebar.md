@@ -1,10 +1,16 @@
-##### Pages
+##### PaStash
 * [Home](https://github.com/sipcapture/paStash/wiki)
 * [Docs](https://github.com/sipcapture/paStash/tree/master/docs)
 * [Commons](https://github.com/sipcapture/paStash/wiki/Common)
 
 ##### Examples
   * [File -> ZMQ](https://github.com/sipcapture/paStash/wiki/Example:-File-to-ZMQ)
+
+##### Elastic Examples
   * [ZMQ -> Elastic](https://github.com/sipcapture/paStash/wiki/Example:-ZMQ-to-Elastic)
   * [NetFlow -> Elastic](https://github.com/sipcapture/paStash/wiki/Example:-Netflow-to-Elastic)
   * [Syslog -> Elastic](https://github.com/sipcapture/paStash/wiki/Example:-Syslog-MicroTik)
+
+##### HEP+VoIP Examples
+  * [AVAYA SM Logs](https://github.com/sipcapture/paStash/wiki/Example:-AVAYA-Logs)
+  * [SONUS SBC Logs](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Logs)
