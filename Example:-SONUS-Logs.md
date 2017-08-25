@@ -4,7 +4,10 @@ This example recipe will (attempt) conversion of Sonus SBC logs back into SIP HE
 ### Dependencies
 paStash needs the following additional modules installed before execution:
 ```
-npm install oniguruma
+# git clone https://github.com/sipcapture/paStash
+# cd paStash/
+# npm install
+# npm install oniguruma
 ```
 
 ## Recipe
