@@ -7,47 +7,41 @@ paStash needs the following additional modules installed before execution:
 # git clone https://github.com/sipcapture/paStash
 # cd paStash/
 # npm install
-# npm install oniguruma
+# npm install moment
 ```
 
 ## Recipe
 ```
 input {
   file {
-    path => "/var/log/sonus/webui.log"
+    path => "/var/log/sonus-webui.log"
     #    start_index => 0
   }
 }
 
 filter {
-  multiline {
-    start_line_regex => /^\[\d{4}-\d{2}-\d{2}/
-  }
-  grok {
-    match => '(?m)\[%{TIMESTAMP_ISO8601:timestamp}\] %{WORD:pid} %{WORD:seq} \n%{GREEDYDATA:payload}'
-  }
-  regex {
-    regex => /From:.*\@(.*)\:(\d+)/
-    fields => [srcIp,srcPort]
-  }
-  regex {
-    regex => /To:.*\@(.*)\:(\d+)/
-    fields => [dstIp,dstPort]
-  }
-  regex {
-    regex => /Call-I.*: (.*)/
-    fields => [correlation_id]
-  }
+  app_sonus {}
 }
 
 output {
-  if [tags] != "_grokparsefailure" {
+  if [rcinfo] != 'undefined' {
         hep {
           host => '127.0.0.1'
-          port => 9063
+          port => 9060
           hep_id => 2222
           hep_type => 1
         }
   }
 }
+```
+
+## Usage
+```
+./bin/pastash --config_file=/path/to/pastash_sonus.conf
+```
+
+### Raw Logs
+```
+[2017-07-27 10:46:40,281] 5993 0001 com.sonus.sbc.sip DEBUG (TransportLayer.cpp:733) - 0x41828600 sending from [10.3.2.1]:38058 to [10.5.4.3]:5060 GCID=2115, size=1038 over 00TCP25063-38058 attempt(1) (If:14031) ln(828):
+[2017-07-27 10:46:40,947] 6004 0001 com.sonus.sbc.sip DEBUG (TransportLayer.cpp:979) - DataReadCB: Incoming message on [10.3.2.1]:38058 from [10.5.4.3]:5060 size=728, data: 0x4181cb58, current chunk: 0
 ```
