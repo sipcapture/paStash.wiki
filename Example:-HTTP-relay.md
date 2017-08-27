@@ -11,7 +11,7 @@ output {
   http_post {
     host => 10.0.0.1
     port => 18090
-    path => #{path}
+    path => '#{path}'
   }
 }
 ```
