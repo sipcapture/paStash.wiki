@@ -7,6 +7,8 @@ input {
   }
 }
 
+filter { ... }
+
 output {
   http_post {
     host => 10.0.0.1
