@@ -1,4 +1,4 @@
-HTTP Relay w/ path routing
+paStash can be used to spin up a simple HTTP Relay w/ optional filters and path routing
 ```
 input {
   http {
