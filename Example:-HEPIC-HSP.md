@@ -1,4 +1,4 @@
-# HEPIC HSP
+# HEPIC HSP CDR
 The [HEPIC](http://hepic.tel) platform can export its metrics and CDRs using the HSP protocol.
 The ```hsp``` paStash module implements support for decoding its bencode-style format and fields.
 
@@ -21,6 +21,7 @@ filter {
 output {
   elasticsearch {
     index_prefix => 'cdr_#{gid}'
+    data_type => 'cdr'
     host => localhost
     port => 9200
     bulk_limit => 200
