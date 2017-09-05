@@ -12,7 +12,10 @@ input {
 }
 
 filter {
-  app_hsp {}
+  app_hsp {
+    default_cc => '31'
+    sqlite_db => '/usr/local/hspserver/etc/prefix_data.sqlite'
+  }
 }
 
 output {
