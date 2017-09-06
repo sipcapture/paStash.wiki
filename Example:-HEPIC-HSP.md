@@ -2,6 +2,15 @@
 The [HEPIC](http://hepic.tel) platform can export its metrics and CDRs using the HSP protocol.
 The ```hsp``` paStash module implements support for decoding its bencode-style format and fields.
 
+### HEPIC settings
+```
+[cdr]
+enable = true
+callonly = true
+host = 127.0.0.1
+port = 88909
+```
+
 ## Recipe
 ```
 input {
