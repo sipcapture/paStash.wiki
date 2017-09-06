@@ -15,3 +15,4 @@
 ##### HEP+VoIP Examples
   * [AVAYA SM Logs](https://github.com/sipcapture/paStash/wiki/Example:-AVAYA-Logs)
   * [SONUS SBC Logs](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Logs)
+  * [HEPIC HSP CDRs](https://github.com/sipcapture/paStash/wiki/Example:-HEPIC-HSP)
