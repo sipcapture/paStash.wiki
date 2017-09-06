@@ -24,6 +24,9 @@ filter {
   app_hsp {
     default_cc => '31'
     sqlite_db => '/usr/local/hspserver/etc/prefix_data.sqlite'
+    strip_local => '^0[1-9]'
+    strip_dialprefix => '^00'
+    strip_testuser => '^5000'
   }
 }
 
