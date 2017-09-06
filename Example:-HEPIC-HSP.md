@@ -47,7 +47,6 @@ output {
 ### Output Sample
 ```
 [STDOUT] {
-  "message": {
     "type": "call",
     "uuid": "3246d56d-92d3-11e7-956d-000019432987",
     "gid": 10,
@@ -106,11 +105,6 @@ output {
     "d_country": "Netherlands",
     "d_prefix": "31",
     "d_price": "0.74897029109706"
-  },
-  "host": "127.0.0.1",
-  "udp_port": "88909",
-  "@timestamp": "2017-09-06T07:16:20.897Z",
-  "@version": "1"
 }
 
 ```
