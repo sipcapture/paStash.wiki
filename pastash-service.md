@@ -1,13 +1,14 @@
-## paStash Service
+## paStash as Service
 
+### FOREVER
 In order to run ```paStash``` as a service using forever, follow this guide:
 
-### Install ```forever```:
+#### Install ```forever```:
 ```
 sudo npm install -g forever
 ```
 
-### Start Service
+#### Start Service
 ```
 forever start ./bin/pastash --config_file=/path/to/pastash.conf
 ```
@@ -18,7 +19,7 @@ Forever restarts your app when it crashes or stops for some reason. To restrict 
 forever -m5 ./bin/pastash --config_file=/path/to/pastash.conf
 ```
 
-### Manage Services:
+#### Manage Services:
 
 ```
 forever list
@@ -34,4 +35,26 @@ Restarting a running process goes:
 
 ```
 forever restart 0
+```
+
+---------
+### UPSTART
+
+This sample upstart script will handle respawning paStash in the event that it crashes. It will give up attempts to respawn your application if it crashes 3 or more times in less than 15 seconds.
+
+##### /etc/init/pastash_daemon.conf
+```
+description "paSTash Daemon"
+author      "QXIP"
+
+stop on shutdown
+
+respawn
+respawn limit 3 15
+
+script
+  export APP_HOME="/usr/src/pastash"
+  cd $APP_HOME
+  exec sudo -u user /usr/bin/node ./bin/pastash --config_dir=/opt/pastash/configs
+end script
 ```
