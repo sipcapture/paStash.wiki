@@ -6,6 +6,7 @@
 ##### Examples
   * [File -> ZMQ](https://github.com/sipcapture/paStash/wiki/Example:-File-to-ZMQ)
   * [HTTP -> HTTP](https://github.com/sipcapture/paStash/wiki/Example:-HTTP-relay)
+  * [SYSLOG -> SPLUNK](https://github.com/sipcapture/paStash/wiki/Example:-Syslog----Splunk)
 
 ##### Elastic Examples
   * [ZMQ -> Elastic](https://github.com/sipcapture/paStash/wiki/Example:-ZMQ-to-Elastic)
