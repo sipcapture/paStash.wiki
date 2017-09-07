@@ -52,7 +52,10 @@ output {
   }
 }
 ```
-
+### Run
+```
+./bin/pastash --config_file=/path/to/pastash_hsp.conf
+```
 
 
 ### Output Sample
