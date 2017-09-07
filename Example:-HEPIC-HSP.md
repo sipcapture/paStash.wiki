@@ -39,6 +39,10 @@ output {
     bulk_limit => 200
     bulk_timeout => 100
   }
+  splunk {
+    token => "your-token-here"
+    splunk_url => "https://input-xxx.cloud.splunk.com:8088/services/collector/event"
+  }
 }
 ```
 
