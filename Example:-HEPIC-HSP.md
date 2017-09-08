@@ -35,6 +35,12 @@ filter {
     strip_dialprefix => '^00'
     strip_testuser => '^5000'
   }
+  sqlite {
+    db => '/path/to/peers.db'
+    query => 'SELECT * from peers WHERE id=(?) limit 1;'
+    source_field => 'from_user'
+    target_field => 'peer_lookup'
+  }
 }
 
 output {
@@ -118,7 +124,12 @@ output {
     "d_total_cost": 0.00399450821918432,
     "d_country": "Netherlands",
     "d_prefix": "31",
-    "d_price": "0.74897029109706"
+    "d_price": "0.74897029109706",
+    "peer_lookup": {
+      "id": "5000",
+      "customer": "QXIP",
+      "tenant": "QXIP BV (qxip)"
+    }
 }
 
 ```
