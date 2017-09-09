@@ -6,7 +6,9 @@ paStash
 What is it ?
 ---
 
-It's a [NodeJS](http://nodejs.org) fork of [node-logstash](https://raw.github.com/bpaquet/node-logstash) with extensions specialized for the HEPIC stack.
+PaStasH (pastaʃ'ʃ-utta) is a NodeJS multi I/O processor supporting ingestion, decoding, interpolation and correlation of data - be it logs, packets, events and beyond. PaStash supports the Logstash configuration format and delivers cross-functionality comparable to "Beats" with custom modules, providing a flexible and agnostig data pipelining tool.
+
+If you're dealing with Real-Time communications, you'll love some of paStash modules!
 
 
 What to do with paStash ?
