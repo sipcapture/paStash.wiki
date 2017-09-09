@@ -14,6 +14,8 @@
   * [Syslog -> Elastic](https://github.com/sipcapture/paStash/wiki/Example:-Syslog-MicroTik)
 
 ##### HEP+VoIP Examples
+  * [FREESWITCH ESL](https://github.com/sipcapture/paStash/wiki/Example:-FreeSwitch-ESL)
+  * [ASTERISK AMI](https://github.com/sipcapture/paStash/wiki/Example:-Asterisk-AMI)
   * [AVAYA SM Logs](https://github.com/sipcapture/paStash/wiki/Example:-AVAYA-Logs)
   * [SONUS SBC Logs](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Logs)
   * [HEPIC HSP CDRs](https://github.com/sipcapture/paStash/wiki/Example:-HEPIC-HSP)
