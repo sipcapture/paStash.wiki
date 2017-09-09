@@ -1,4 +1,21 @@
-## paStash as Service
+## Installation
+
+PaStash can be built manually or easily installed with npm.
+
+#### NPM Install
+```
+sudo npm install -g pastash
+```
+#### Manual Install
+```
+git clone https://github.com/sipcapture/pastash/
+cd pastash
+npm install
+```
+
+
+
+## Running as Service
 
 ### FOREVER
 In order to run ```paStash``` as a service using forever, follow this guide:
