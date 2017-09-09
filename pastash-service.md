@@ -27,13 +27,13 @@ sudo npm install -g forever
 
 #### Start Service
 ```
-forever start ./bin/pastash --config_file=/path/to/pastash.conf
+forever start pastash --config_file=/path/to/pastash.conf
 ```
 
 Forever restarts your app when it crashes or stops for some reason. To restrict restarts to 5 you could use:
 
 ```
-forever -m5 ./bin/pastash --config_file=/path/to/pastash.conf
+forever -m5 pastash --config_file=/path/to/pastash.conf
 ```
 
 #### Manage Services:
@@ -72,6 +72,6 @@ respawn limit 3 15
 script
   export APP_HOME="/usr/src/pastash"
   cd $APP_HOME
-  exec sudo -u user /usr/bin/node ./bin/pastash --config_dir=/opt/pastash/configs
+  exec sudo -u user /usr/bin/node /usr/local/bin/pastash --config_dir=/opt/pastash/configs
 end script
 ```
