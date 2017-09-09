@@ -1,3 +1,8 @@
+## Freeswitch ESL
+
+The ```esl``` plugin is used to get events from [Freeswitch ESL](https://freeswitch.org). 
+
+
 ```
 input {
   esl {
