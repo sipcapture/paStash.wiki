@@ -18,7 +18,8 @@ host = 127.0.0.1
 port = 18909
 ```
 
-## Recipe
+## Collector Recipe
+Save the following recipe to a file: ```/opt/pastash/etc/hsp_cdr.conf``
 ```
 input {
   udp {
@@ -147,6 +148,7 @@ In this recipe, we'll fork UDP streams with HSP Statistics to a custom collector
 * Target port: 8904, 18905
 
 ### Fork up
+Save the following recipe to a file: ```/opt/pastash/etc/hsp_fork.conf``
 ```
 input {
   udp {
@@ -170,7 +172,9 @@ output {
 }
 ```
 
-### Recipe
+### Collector Recipe
+Save the following recipe to a file: ```/opt/pastash/etc/hsp_stats.conf``
+
 ```
 input {
   udp {
