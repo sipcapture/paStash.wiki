@@ -138,9 +138,15 @@ output {
 
 # HEPIC HSP Stats
 
-PaStash can also be used to fork udp/tcp streams of data to multiple recipients, including HEPIC HSP stats.
+PaStash can also be used to fork udp/tcp streams of data to multiple recipients.
 
-### Setup Fork
+In this recipe, we'll fork UDP streams with HSP Statistics to a custom collector.
+
+* Original port: 8904
+* Forking port: 18904
+* Target port: 8904, 18905
+
+### Fork up
 ```
 input {
   udp {
