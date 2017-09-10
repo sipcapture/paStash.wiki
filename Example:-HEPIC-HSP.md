@@ -252,6 +252,8 @@ output {
 
 # Full Meal: CDR + Stats
 
+<img src="https://i.imgur.com/1ae1qEF.png" />
+
 ##### HSP CDR Collector & Forwarder:
 ```
 forever start pastash --config_file=/opt/pastash/etc/hsp_cdr.conf
