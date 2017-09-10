@@ -64,7 +64,7 @@ output {
 ./bin/pastash --config_file=/path/to/pastash_hsp.conf
 ```
 
-
+<!--
 ### Output Sample
 ```
 [STDOUT] {
@@ -134,6 +134,7 @@ output {
 }
 
 ```
+-->
 
 ----------
 
@@ -219,7 +220,7 @@ output {
 
 ```
 
-
+<!--
 #### Example
 ```
 [STDOUT] {
@@ -247,6 +248,7 @@ output {
   "type": "c"
 }
 ```
+-->
 
 # Full Meal: CDR + Stats
 
