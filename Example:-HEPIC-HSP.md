@@ -143,9 +143,20 @@ PaStash can also be used to fork udp/tcp streams of data to multiple recipients.
 
 In this recipe, we'll fork UDP streams with HSP Statistics to a custom collector.
 
-* Original port: 8904
-* Forking port: 18904
-* Target port: 8904, 18905
+* Original port: ```8904```
+* Forking port: ```18904```
+* Target ports: ```8904```, ```18905```
+
+### HEPIC Settings
+```
+[statistics]
+enable = true
+internal = true
+driver = carbon
+host = 127.0.0.1
+port = 18904
+...
+```
 
 ### Fork up
 Save the following recipe to a file: ```/opt/pastash/etc/hsp_fork.conf``
