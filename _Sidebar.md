@@ -19,4 +19,5 @@
   * [ASTERISK AMI](https://github.com/sipcapture/paStash/wiki/Example:-Asterisk-AMI)
   * [AVAYA SM Logs](https://github.com/sipcapture/paStash/wiki/Example:-AVAYA-Logs)
   * [SONUS SBC Logs](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Logs)
-  * [HEPIC HSP CDRs](https://github.com/sipcapture/paStash/wiki/Example:-HEPIC-HSP)
+  * [HEPIC HSP CDRs](https://github.com/sipcapture/paStash/wiki/Example:-HEPIC-HSP#hepic-hsp-cdr)
+  * [HEPIC HSP Stats](https://github.com/sipcapture/paStash/wiki/Example:-HEPIC-HSP#hepic-hsp-stats)
