@@ -232,3 +232,16 @@ output {
   "type": "c"
 }
 ```
+
+# Full Meal: CDR + Stats
+
+##### HSP CDR Collector & Forwarder:
+```
+forever start pastash --config_file=/opt/pastash/etc/hsp_cdr.conf
+```
+
+##### HSP STATS Collector & Forker:
+````
+forever start pastash --config_file=/opt/pastash/etc/hsp_fork.conf
+forever start pastash --config_file=/opt/pastash/etc/hsp_stats.conf
+```
