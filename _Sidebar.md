@@ -3,6 +3,7 @@
 * [Docs](https://github.com/sipcapture/paStash/tree/master/docs)
 * [Commons](https://github.com/sipcapture/paStash/wiki/Common)
 * [Setup](https://github.com/sipcapture/paStash/wiki/pastash-service)
+* [Plugins](https://github.com/sipcapture/paStash/wiki/Plugins)
 
 ##### Examples
   * [File -> ZMQ](https://github.com/sipcapture/paStash/wiki/Example:-File-to-ZMQ)
