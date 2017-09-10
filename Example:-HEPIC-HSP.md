@@ -136,10 +136,11 @@ output {
 
 ----------
 
-# HSP Stats
+# HEPIC HSP Stats
 
-PaStash can also be used to fork udp/tcp streams of data to multiple recipients, including itself.
+PaStash can also be used to fork udp/tcp streams of data to multiple recipients, including HEPIC HSP stats.
 
+### Setup Fork
 ```
 input {
   udp {
@@ -163,3 +164,65 @@ output {
 }
 ```
 
+### Recipe
+```
+input {
+  udp {
+    host => 127.0.0.1
+    port => 18905
+    type => 'stats'
+  }
+}
+
+filter {
+  if [type] == 'stats' {
+    app_hsp {}
+  }
+}
+
+output {
+  stdout {}
+  elasticsearch {
+    index_prefix => 'stats_#{gid}'
+    data_type => 'stats'
+    host => localhost
+    port => 9200
+    bulk_limit => 200
+    bulk_timeout => 100
+  }
+  splunk {
+    token => "your-token-here"
+    splunk_url => "https://input-xxx.cloud.splunk.com:8088/services/collector/event"
+  }
+}
+
+```
+
+
+#### Example
+```
+[STDOUT] {
+  "val": 2,
+  "ts": 1505048640,
+  "cnt": "reply",
+  "gid": 10,
+  "tab": "all",
+  "ip": "ip",
+  "grp": "global",
+  "reply": 200,
+  "cseq": "OPTIONS",
+  "type": "c"
+}
+[STDOUT] {
+  "val": 1,
+  "ts": 1505048640,
+  "cnt": "reply",
+  "gid": 10,
+  "tab": "all",
+  "ip": "ip",
+  "grp": "global",
+  "reply": 200,
+  "cseq": "OPTIONS",
+  "type": "c"
+}
+```
