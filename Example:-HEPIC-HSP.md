@@ -3,6 +3,11 @@ The [HEPIC](http://hepic.tel) platform can export realtime metrics and CDRs usin
 The ```hsp``` paStash module implements support for decoding its bencode-style format and fields.
 
 #### Installation
+##### npm
+```
+# sudo npm install -g pastash
+```
+##### git (manual)
 ```
 # git clone https://github.com/sipcapture/paStash
 # cd paStash/
