@@ -15,7 +15,7 @@ The ```hsp``` paStash module implements support for decoding its bencode-style f
 enable = true
 callonly = true
 host = 127.0.0.1
-port = 88909
+port = 18909
 ```
 
 ## Recipe
@@ -23,7 +23,7 @@ port = 88909
 input {
   udp {
     host => 127.0.0.1
-    port => 88909
+    port => 18909
   }
 }
 
@@ -133,3 +133,33 @@ output {
 }
 
 ```
+
+----------
+
+# HSP Stats
+
+PaStash can also be used to fork udp/tcp streams of data to multiple recipients, including itself.
+
+```
+input {
+  udp {
+    host => 127.0.0.1
+    port => 18904
+  }
+}
+
+output {
+  udp {
+    host => 127.0.0.1
+    port => 18905
+    serializer => raw
+  }
+
+  udp {
+    host => 127.0.0.1
+    port => 8904
+    serializer => raw
+  }
+}
+```
+
