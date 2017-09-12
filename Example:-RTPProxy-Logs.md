@@ -1,6 +1,6 @@
 ### RTPProxy to RTPAgent Correlation
 
-PaStash ```app_rtpproxy``` can extract RTP to SIP correlation and details from debug logs:
+PaStash ```app_rtpproxy``` can extract RTP-to-SIP IP:port correlation and details from debug logs:
 
 ##### Sample Logs
 ```
@@ -16,8 +16,7 @@ Aug 18 06:01:41 rtpa rtpproxy[8027]: DBUG:doreply: sending reply "17402_275704 5
 ```
 input {
   file {
-    path => "/var/log/sonus-webui.log"
-    #    start_index => 0
+    path => "/var/log/rtpproxy.log"
   }
 }
 
@@ -27,7 +26,7 @@ filter {
 
 output {
   http_post {
-    host => ['10.0.0.1']
+    host => ['rtpagent.host.name']
     port => 18090
     path => '/api/transaction/#{method}'
   }
@@ -35,24 +34,3 @@ output {
 ```
 
 
-##### Output
-```
-[STDOUT] {
-  "message": {
-    "media": [
-      {
-        "codec": "PCMA",
-        "port": "56726",
-        "ip": "10.20.0.2"
-      }
-    ],
-    "direction": 0,
-    "method": "create",
-    "correlation_id": "b372ce50185fadc713c466c071f15fbd25bb650dbc8cab4a0c0-0082-7266"
-  },
-  "path": "/tmp/rtpproxy.log",
-  "host": "localhost",
-  "@timestamp": "2017-09-12T14:41:22.668Z",
-  "@version": "1"
-}
-```
