@@ -34,3 +34,34 @@ output {
 ```
 
 
+#### Output
+```
+[STDOUT] {
+  "media": [
+    {
+      "codec_name": "PCMU",
+      "codec_pt": 18,
+      "codec_rate": 8000,
+      "direction": 0,
+      "port": "56726",
+      "ip": "10.20.0.2"
+    }
+  ],
+  "method": "delete",
+  "correlation_id": "b372ce50185fadc713c466c071f15fbd25bb650dbc8cab4a0c0-0082-7266"
+}
+[STDOUT] {
+  "media": [
+    {
+      "codec_name": "PCMU",
+      "codec_pt": 0,
+      "codec_rate": 8000,
+      "direction": 1,
+      "port": "56726",
+      "ip": "10.20.0.2"
+    }
+  ],
+  "method": "delete",
+  "correlation_id": "b372ce50185fadc713c466c071f15fbd25bb650dbc8cab4a0c0-0082-7266"
+}
+```
