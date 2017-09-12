@@ -1,6 +1,6 @@
 ### RTPProxy to RTPAgent Correlation
 
-PaStash ```app_rtpproxy``` is designed to extract **RTP**-to-**SIP** correlation and details from debug logs of a running RTPProxy instance.
+PaStash ```app_rtpproxy``` is designed to extract **RTP**-to-**SIP** correlation and details from debug logs of a running RTPProxy instance, managed by OpenSIPS.
 
 ##### Sample Logs
 ```
