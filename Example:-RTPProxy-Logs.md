@@ -47,7 +47,7 @@ output {
       "ip": "10.20.0.2"
     }
   ],
-  "method": "delete",
+  "method": "create",
   "correlation_id": "b372ce50185fadc713c466c071f15fbd25bb650dbc8cab4a0c0-0082-7266"
 }
 [STDOUT] {
