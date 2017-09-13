@@ -5,8 +5,12 @@
 * [Setup](https://github.com/sipcapture/paStash/wiki/pastash-service)
 * [Plugins](https://github.com/sipcapture/paStash/blob/master/README.md#plugins-list)
 
+##### Distribution
+  * [ZeroMQ](https://github.com/sipcapture/paStash/wiki/Example:-File-to-ZMQ)
+  * [AMQP](https://github.com/sipcapture/paStash/wiki/Example:-File-to-AMQP)
+
+
 ##### Examples
-  * [ZeroMQ Chains](https://github.com/sipcapture/paStash/wiki/Example:-File-to-ZMQ)
   * [HTTP -> HTTP](https://github.com/sipcapture/paStash/wiki/Example:-HTTP-relay)
   * [SYSLOG -> SPLUNK](https://github.com/sipcapture/paStash/wiki/Example:-Syslog----Splunk)
 
