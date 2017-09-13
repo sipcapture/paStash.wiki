@@ -8,7 +8,7 @@ paStash itself needs to be installed in order to use this recipe:
 # npm install
 ```
 
-#### Recipe
+#### Recipe (parallel)
 ```
 input {
   http {
@@ -25,6 +25,30 @@ output {
   }
 }
 ```
+
+#### Recipe (serial)
+```
+input {
+  http {
+    host => 127.0.0.1
+    port => 8090
+  }
+}
+
+output {
+  http_post {
+    host => ['10.0.0.1']
+    port => 18090
+    path => '#{path}'
+  }
+  http_post {
+    host => ['10.0.0.2']
+    port => 18090
+    path => '#{path}'
+  }
+}
+```
+
 
 #### Usage
 ```
