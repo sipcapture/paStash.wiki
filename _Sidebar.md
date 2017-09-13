@@ -6,7 +6,7 @@
 * [Plugins](https://github.com/sipcapture/paStash/blob/master/README.md#plugins-list)
 
 ##### Examples
-  * [File -> ZMQ](https://github.com/sipcapture/paStash/wiki/Example:-File-to-ZMQ)
+  * [ZeroMQ Chains](https://github.com/sipcapture/paStash/wiki/Example:-File-to-ZMQ)
   * [HTTP -> HTTP](https://github.com/sipcapture/paStash/wiki/Example:-HTTP-relay)
   * [SYSLOG -> SPLUNK](https://github.com/sipcapture/paStash/wiki/Example:-Syslog----Splunk)
 
