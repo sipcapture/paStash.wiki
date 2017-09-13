@@ -1,5 +1,5 @@
 ## ZMQ
-PaStash natively support AMQP exchanges, like a RabbitMQ for distribution and queuing of messages.
+PaStash natively support [AMQP exchange](https://www.rabbitmq.com/tutorials/amqp-concepts.html) such as [RabbitMQ](http://www.rabbitmq.com/) for distribution and queuing of processed messages.
 
 #### Log Agent(s)
 ```
