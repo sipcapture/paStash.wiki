@@ -8,7 +8,9 @@ paStash itself needs to be installed in order to use this recipe:
 # npm install
 ```
 
-#### Recipe (parallel)
+#### Recipe
+
+##### Parallel
 ```
 input {
   http {
@@ -26,7 +28,7 @@ output {
 }
 ```
 
-#### Recipe (serial)
+##### Serial
 ```
 input {
   http {
