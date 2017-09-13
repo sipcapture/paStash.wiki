@@ -1,5 +1,7 @@
-#### Log Agent
+## ZMQ
+PaStash natively support ZeroMQ (also spelled ØMQ, 0MQ or ZMQ) a high-performance asynchronous messaging library, aimed at use in distributed or concurrent applications without a dedicated message broker.
 
+#### Log Agent(s)
 ```
 input {
   file {
