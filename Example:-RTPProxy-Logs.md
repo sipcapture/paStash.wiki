@@ -14,7 +14,7 @@ Aug 18 06:01:41 rtpa rtpproxy[8027]: DBUG:doreply: sending reply "17402_275704 5
 
 #### Recipe
 
-#### RTPProxy > Log Agent(s)
+##### RTPProxy > Log Agent(s)
 ```
 input {
   file {
@@ -29,7 +29,7 @@ output {
 }
 ```
 
-### Log Server > RTPAgent
+##### Log Server > RTPAgent
 ```
 input {
  zeromq {
@@ -43,7 +43,7 @@ filter {
 
 output {
   http_post {
-    host => ['rtpagent.host.name']
+    host => ['127.0.0.1']
     port => 18090
     path => '/api/transaction/#{method}'
   }
