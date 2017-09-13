@@ -9,6 +9,7 @@ paStash itself needs to be installed in order to use this recipe:
 ```
 
 #### Recipe
+There are two approaches to achieve distribution/forking of HTTP/S messages using paStash:
 
 ##### Parallel
 ```
