@@ -1,6 +1,6 @@
 ### RTPProxy to RTPAgent Correlation
 
-PaStash ```app_rtpproxy``` is designed to extract **RTP**-to-**SIP** correlation and details from debug logs of a running RTPProxy instance, managed by OpenSIPS.
+PaStash ```app_rtpproxy``` is designed to extract **RTP**-to-**SIP** correlation and details from debug logs of a running RTPProxy instance, managed by OpenSIPS. It can use ZeroMQ to distribute correlation across many nodes.
 
 ##### Sample Logs
 ```
@@ -13,10 +13,27 @@ Aug 18 06:01:41 rtpa rtpproxy[8027]: DBUG:doreply: sending reply "17402_275704 5
 ```
 
 #### Recipe
+
+#### RTPProxy > Log Agent(s)
 ```
 input {
   file {
     path => "/var/log/rtpproxy.log"
+  }
+}
+
+output {
+  zeromq {
+    address => ["tcp://log_server:5555"]
+  }
+}
+```
+
+### Log Server > RTPAgent
+```
+input {
+ zeromq {
+    address => ["tcp://0.0.0.0:5555"]
   }
 }
 
@@ -31,8 +48,8 @@ output {
     path => '/api/transaction/#{method}'
   }
 }
-```
 
+```
 
 #### Output
 ```
