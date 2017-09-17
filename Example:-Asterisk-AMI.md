@@ -17,8 +17,8 @@ webenabled = no
 ; so this is the section for the user named "mark"
 [admin]
 secret = admin;
-; read options: system, call, log, verbose, command, agent, user, all
-read = call;
+; read options: system, security, call, log, verbose, command, agent, user, all
+read = security;
 ```
 
 
@@ -33,35 +33,67 @@ input {
   }
 }
 
-output {
-  stdout {}
+filter {
+  compute_field {
+    field => correlation_id
+    value => "#{SessionID}"
+  }
+  mustache {
+    template => '{{Event}} {{LocalAddress}} -> {{RemoteAddress}}: {{AccountID}} (AUTH: {{UsingPassword}})'
+    target_field => 'payload'
+  }
 }
+
+output {
+  hep {
+    host => 127.0.0.1
+    port => 9060
+    hep_id => 2022
+    hep_type => 100
+  }
+}
+
 ```
 
 
 #### Output
 ```
 [STDOUT] {
-  "Event": "HangupRequest",
-  "Privilege": "call,all",
-  "Channel": "PJSIP/asterisk1-00000000",
-  "ChannelState": "6",
-  "ChannelStateDesc": "Up",
-  "CallerIDNum": "asterisk1",
-  "CallerIDName": "<unknown>",
-  "ConnectedLineNum": "<unknown>",
-  "ConnectedLineName": "<unknown>",
-  "Language": "en",
-  "AccountCode": "",
-  "Context": "inbound",
-  "Exten": "3333",
-  "Priority": "4",
-  "Uniqueid": "1505675286.0",
-  "Linkedid": "1505675286.0",
-  "Cause": "16",
+  "Event": "ChallengeSent",
+  "Privilege": "security,all",
+  "EventTV": "2017-09-17T20:02:49.331+0000",
+  "Severity": "Informational",
+  "Service": "PJSIP",
+  "EventVersion": "1",
+  "AccountID": "asterisk1",
+  "SessionID": "969910647",
+  "LocalAddress": "IPV4/UDP/167.114.148.48/5060",
+  "RemoteAddress": "IPV4/UDP/80.101.51.6/61782",
+  "Challenge": "",
   "host": "localhost.localdomain",
-  "@timestamp": "2017-09-17T19:08:13.646Z",
-  "@version": "1"
+  "@timestamp": "2017-09-17T20:02:49.374Z",
+  "@version": "1",
+  "correlation_id": "969910647",
+  "payload": "969910647 received localhost.localdomain"
 }
+[STDOUT] {
+  "Event": "SuccessfulAuth",
+  "Privilege": "security,all",
+  "EventTV": "2017-09-17T20:02:49.430+0000",
+  "Severity": "Informational",
+  "Service": "PJSIP",
+  "EventVersion": "1",
+  "AccountID": "asterisk1",
+  "SessionID": "969910647",
+  "LocalAddress": "IPV4/UDP/167.114.148.48/5060",
+  "RemoteAddress": "IPV4/UDP/80.101.51.6/61782",
+  "UsingPassword": "1",
+  "host": "localhost.localdomain",
+  "@timestamp": "2017-09-17T20:02:49.473Z",
+  "@version": "1",
+  "correlation_id": "969910647",
+  "payload": "969910647 received localhost.localdomain"
+}
+
 
 ```
