@@ -17,6 +17,7 @@ webenabled = no
 ; so this is the section for the user named "mark"
 [admin]
 secret = admin;
+; read options: system, call, log, verbose, command, agent, user, all
 read = call;
 ```
 
