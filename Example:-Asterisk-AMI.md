@@ -2,6 +2,8 @@
 
 The ```ami``` plugin is used to get events from [Asterisk AMI](https://wiki.asterisk.org/wiki/display/AST/Asterisk+13+AMI+Events). 
 
+In this example, we'll correlate ```security``` events to SIP sessions
+
 ### Asterisk Config
 ```
 ;
