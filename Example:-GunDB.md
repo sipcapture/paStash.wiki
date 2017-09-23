@@ -4,6 +4,8 @@ PaStash-gun branch integrates an experimental **Gun** filter example for read/wr
 
 In this basic example, we're going to use a pair of filters to extract and inject _"al dente"_ fields across different event types from our beloved [Janus WebRTC Gateway](https://github.com/meetecho/janus-gateway)
 
+Gun write optionally supports a ```ttl``` parameter to trigger self-destruction, expressed in seconds.
+
 <img src="http://kitchenjournals.com/wp-content/uploads/2017/01/kj_Parmigiano-Reggiano_007.jpg" width="200"/>
 
 #### Example: ParmiJanus (Pastash + Janus)
@@ -20,6 +22,7 @@ filter{
   gun_write{
     field => session_id
     source => event.opaque_id
+    ttl => 120
   }
  }
  if [type] == 32 {
