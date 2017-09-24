@@ -162,3 +162,85 @@ PUT _template/janus
   }
 }
 ```
+
+
+----------------
+## Working Example
+The following example simulates the shared Gun functionality with TTL expiration
+
+#### Recipe
+Save our Gun recipe to a file, ie: ```/tmp/pastash_gun.conf```
+```
+input {
+  http {
+    port => 4444
+    host => 127.0.0.1
+  }
+}
+
+filter {
+ json_fields {}
+
+ if [type] == 1 {
+   gun_write {
+     gun_shared => true
+     field => session
+     source => event
+     ttl => 10
+   }
+ }
+
+ if [type] == 2 {
+   gun_read {
+     gun_shared => true
+     target_field => correlation
+     field => session
+     source => event
+   }
+ }
+}
+
+output {
+  stdout {}
+}
+```
+#### Run paStash
+```
+./bin/pastash --config_file=/tmp/pastash_gun.conf
+```
+
+#### Validate
+Forge a JSON document with a ```session``` and ```event``` parameters:
+``
+curl -H "Content-Type: application/json" -d '{"event":"xyz","session":"a123", "type": 1}' http://localhost:4444
+```
+
+Immediately after, forge a JSON document with a ```session``` parameter and no events:
+```
+curl -H "Content-Type: application/json" -d '{"session":"a123", "type": 2}' http://localhost:4444
+```
+
+PaStash will use Gun to insert the desired correlation:
+```
+[STDOUT] {
+  "message": "{\"session\":\"a123\", \"type\": 2}",
+  "host": "localhost.localdomain",
+  "http_port": "4444",
+  "type": 2,
+  "@timestamp": "2017-09-24T08:31:07.969Z",
+  "@version": "1",
+  "session": "a123",
+  "correlation": {
+    "event": "xyz"
+  }
+}
+```
+
+Next, wait 10 seconds for the TTL to expire, and send the same document again:
+```
+curl -H "Content-Type: application/json" -d '{"session":"a123", "type": 2}' http://localhost:4444
+```
+
+paStash will no longer find the expired key, and the original object is returned.
+
+
