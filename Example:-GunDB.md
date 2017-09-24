@@ -169,7 +169,7 @@ PUT _template/janus
 The following example simulates the shared Gun functionality with TTL expiration
 
 #### Recipe
-Save our Gun recipe to a file, ie: ```/tmp/pastash_gun.conf```
+Save your Gun recipe to a file, ie: ```/tmp/pastash_gun.conf``` 
 ```
 input {
   http {
@@ -204,14 +204,14 @@ output {
   stdout {}
 }
 ```
-#### Run paStash
+#### Execute paStash
 ```
 ./bin/pastash --config_file=/tmp/pastash_gun.conf
 ```
 
 #### Validate
 Forge a JSON document with a ```session``` and ```event``` parameters:
-``
+```
 curl -H "Content-Type: application/json" -d '{"event":"xyz","session":"a123", "type": 1}' http://localhost:4444
 ```
 
