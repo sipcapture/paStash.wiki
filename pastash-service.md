@@ -2,17 +2,17 @@
 
 PaStash can be built and installed with npm.
 
-#### NPM Install
-```
-sudo npm install -g pastash
-```
-#### GIT Install
+#### GIT Install (latest)
 ```
 git clone https://github.com/sipcapture/pastash/
 cd pastash
 npm install
 ```
 
+#### NPM Install
+```
+sudo npm install -g pastash
+```
 --------
 
 ## Running as Service
