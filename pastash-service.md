@@ -13,10 +13,23 @@ cd pastash
 npm install
 ```
 
-
+--------
 
 ## Running as Service
 
+### PM2
+Create a custom yml file:
+```
+apps:
+  - script   : bin/pastash
+    args: ['--config_file=/opt/pastash.conf']
+```
+Launch using PM2:
+```
+pm2 start /path/to/pastash.yml
+```
+
+----------
 ### FOREVER
 In order to run ```paStash``` as a service using forever, follow this guide:
 
