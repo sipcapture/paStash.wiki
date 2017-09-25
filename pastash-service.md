@@ -1,7 +1,5 @@
 ## Installation
 
-PaStash can be built and installed with npm.
-
 #### GIT Install (latest)
 ```
 git clone https://github.com/sipcapture/pastash/
