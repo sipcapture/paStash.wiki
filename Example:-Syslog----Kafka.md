@@ -16,7 +16,8 @@ filter {}
 output {
   kafka{
     topic=> "hepic"
-    kafkaHost=> "some_url_here"
+    kafkaHost => "some_url_here"
+    debug => true
   }
 }
 ```
