@@ -12,7 +12,8 @@ npm install
 sudo npm install -g pastash
 ```
 
-_note: certain plugins might fail to install without their requirements libraries (libzmq, etc)_
+_note: optional plugins might fail to install in npm without their requirements libraries (libzmq, etc)_
+
 --------
 ## Running as SystemD service
 Install ```add-to-systemd``` utility with npm
