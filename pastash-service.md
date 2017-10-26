@@ -13,12 +13,16 @@ sudo npm install -g pastash
 ```
 --------
 ## Running as SystemD service
+Install ```add-to-systemd``` utility with npm
 ```
-# Install add-to-systemd utility
 npm install -g add-to-systemd
-# add a node server to systemd (will start it on boot)
+```
+Add a pastash service to systemd (will start it on boot)
+```
 add-to-systemd my-pastash-service "$(which pastash) --config_file=/path/to/my-pastash.conf"
-# control the service
+```
+Use systemctl to manage the service
+```
 systemctl start my-pastash-service
 ```
 
