@@ -1,15 +1,15 @@
 ## Installation
 
+#### NPM Install
+```
+sudo npm install -g pastash
+```
+
 #### GIT Install (latest)
 ```
 git clone https://github.com/sipcapture/pastash/
 cd pastash
 npm install
-```
-
-#### NPM Install
-```
-sudo npm install -g pastash
 ```
 
 _note: optional plugins might fail to install in npm without their requirements libraries (libzmq, etc)_
