@@ -30,7 +30,7 @@ systemctl start my-pastash-service
 ```
 
 --------
-## Running as Service
+## Running as Node Service
 
 ### PM2
 #### Install PM2
