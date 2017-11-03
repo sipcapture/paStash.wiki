@@ -2,7 +2,7 @@
 
 The following examples illustrate a few recipes using the experimental PCAP input plugin.
 
-#### SIP Example
+#### IP/UDP/SIP Example
 ```
 input {
   pcap {
@@ -22,7 +22,7 @@ output {
 }
 ```
 
-#### SSL Decoder _(experimental)_
+#### IP/TCP/SSL Pipeline _(experimental)_
 ```
 input {
   pcap {
