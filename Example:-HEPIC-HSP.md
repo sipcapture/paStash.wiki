@@ -36,16 +36,9 @@ input {
 filter {
   app_hsp {
     default_cc => '31'
-    sqlite_db => '/usr/local/hspserver/etc/prefix_data.sqlite'
     strip_local => '^0[1-9]'
     strip_dialprefix => '^00'
     strip_testuser => '^5000'
-  }
-  sqlite {
-    db => '/path/to/peers.db'
-    query => 'SELECT * from peers WHERE id=(?) limit 1;'
-    source_field => 'from_user'
-    target_field => 'peer_lookup'
   }
 }
 
@@ -138,6 +131,25 @@ output {
     }
 }
 
+```
+
+
+```
+filter {
+  app_hsp {
+    default_cc => '31'
+    sqlite_db => '/usr/local/hspserver/etc/prefix_data.sqlite'
+    strip_local => '^0[1-9]'
+    strip_dialprefix => '^00'
+    strip_testuser => '^5000'
+  }
+  sqlite {
+    db => '/path/to/peers.db'
+    query => 'SELECT * from peers WHERE id=(?) limit 1;'
+    source_field => 'from_user'
+    target_field => 'peer_lookup'
+  }
+}
 ```
 -->
 
