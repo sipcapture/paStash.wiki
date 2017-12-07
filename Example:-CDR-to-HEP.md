@@ -1,4 +1,4 @@
-## Asterisk AMI
+## CDR Correlation
 
 In this example, we'll correlate CSV CDRs to SIP Sessions in HOMER using:
 
