@@ -2,12 +2,12 @@
 
 In this example, we'll correlate CSV CDRs to SIP Sessions in HOMER using:
 
-* File Input
-* CSV Filter
-* Mustache Filter
-* HEP Output
+* [File Input](https://github.com/sipcapture/paStash/blob/master/docs/inputs/file.md)
+* [CSV Filter](https://github.com/sipcapture/paStash/blob/master/docs/filters/csv.md)
+* [Mustache Filter](https://github.com/sipcapture/paStash/blob/master/docs/filters/mustache.md)
+* [HEP Output](https://github.com/sipcapture/paStash/blob/master/docs/outputs/hep.md)
 
-By default, only newlines will be processed. For additional options, consults the documentation.
+By default, only newlines will be processed by Input. For more options, consults the [docs](https://github.com/sipcapture/paStash/blob/master/docs).
 
 *NOTE: CSV Header must match 100% or inconsistencies will appear!
 
