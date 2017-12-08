@@ -9,7 +9,7 @@ In this example, we'll correlate CSV CDRs to SIP Sessions in HOMER using:
 
 By default, only newlines will be processed. For additional options, consults the documentation.
 
-*NOTE: CSV Header must match 100% or inconsistencies will appear! Check with ```stdout``` output first.*
+*NOTE: CSV Header must match 100% or inconsistencies will appear!
 
 
 ### Recipe (full CDR)
