@@ -30,3 +30,24 @@ output {
   stdout {}
 }
 ```
+
+###  NSQ to AMQP
+```
+input {
+  nsq {
+    host => '10.0.0.1'
+    port => 4161
+    chanel => 'some_channel'
+    topic => 'nsq_topic'
+  }
+}
+
+output{
+  amqp {
+    host => '10.0.0.2'
+    port => 5672
+    exchange_name => pastash
+    topic => 'amqp_topic'
+  }
+}
+```
