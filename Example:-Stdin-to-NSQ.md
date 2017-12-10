@@ -1,0 +1,16 @@
+# NSQ
+The experimental plugin set allows input/output from NSQ Servers. The parameters are available in the [docs](https://github.com/sipcapture/paStash/blob/master/docs/outputs/nsq.md)
+
+### STDIN to NSQ
+```
+input {
+  stdin {}
+}
+
+output {
+  nsq {
+    dataUrl => '10.0.0.1'
+    topic => 'new_topic'
+  }
+}
+```
