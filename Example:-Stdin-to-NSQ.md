@@ -14,3 +14,19 @@ output {
   }
 }
 ```
+
+###  NSQ to STDOUT
+```
+input {
+  nsq {
+    host => '10.0.0.1'
+    port => 4161
+    chanel => 'some_channel'
+    topic => 'new_topic'
+  }
+}
+
+output {
+  stdout {}
+}
+```
