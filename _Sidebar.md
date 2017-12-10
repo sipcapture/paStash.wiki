@@ -16,7 +16,7 @@
   * [ZMQ -> Elastic](https://github.com/sipcapture/paStash/wiki/Example:-ZMQ-to-Elastic)
   * [NetFlow -> Elastic](https://github.com/sipcapture/paStash/wiki/Example:-Netflow-to-Elastic)
   * [Syslog -> Elastic](https://github.com/sipcapture/paStash/wiki/Example:-Syslog-MicroTik)
-  * [SYSLOG -> SPLUNK](https://github.com/sipcapture/paStash/wiki/Example:-Syslog----Splunk)
+  * [Syslog -> Splunk](https://github.com/sipcapture/paStash/wiki/Example:-Syslog----Splunk)
 
 ##### HEP+VoIP Examples
   * [ASTERISK AMI](https://github.com/sipcapture/paStash/wiki/Example:-Asterisk-AMI)
