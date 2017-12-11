@@ -30,7 +30,8 @@ output {
   }
 }
 ```
-
+### Have Fun!
+<img src="https://i.imgur.com/W34xjLk.png"/>
 
 ### ES Mapping
 ```
