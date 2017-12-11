@@ -29,7 +29,6 @@ output {
     data_type => netflow
   }
 }
-r
 ```
 
 
@@ -85,4 +84,8 @@ r
     }
   }
 }
+```
+#### PUT Mapping
+```
+curl -XPUT localhost:9200/_template/netflow_template --data @netflow_template.json
 ```
