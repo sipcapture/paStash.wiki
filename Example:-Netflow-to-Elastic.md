@@ -2,7 +2,7 @@
 ```
 input {
   netflowv9 {
-    port => 1234
+    port => 2055
   }
 }
 
