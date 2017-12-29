@@ -2,7 +2,7 @@
 * [Home](https://github.com/sipcapture/paStash/wiki)
 * [Docs](https://github.com/sipcapture/paStash/tree/master/docs)
 * [Commons](https://github.com/sipcapture/paStash/wiki/Common)
-* [Setup](https://github.com/sipcapture/paStash/wiki/pastash-service)
+* [Installation](https://github.com/sipcapture/paStash/wiki/pastash-service)
 * [Plugins](https://github.com/sipcapture/paStash/blob/master/README.md#plugins-list)
 
 ##### Distribution
