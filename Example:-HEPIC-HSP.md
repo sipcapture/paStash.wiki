@@ -1,6 +1,6 @@
 # HEPIC HSP CDR
 The [HEPIC](http://hepic.tel) platform can export realtime metrics and CDRs using the HSP protocol.
-The ```hsp``` paStash module implements support for decoding its bencode-style format and fields.
+The ```hsp``` paStash module implements support for decoding its bencode-style float format and fields.
 
 #### Installation
 ##### npm
@@ -267,7 +267,7 @@ output {
 ```
 -->
 
-# Full Meal: CDR + Stats
+# Family Meal: Local + Remote CDR & Stats
 
 <img src="https://i.imgur.com/1ae1qEF.png" />
 
