@@ -36,8 +36,10 @@ ppsguard --max_pps=100 --interface eth0 --udp 127.0.0.1:1234
 ```
 0|pastash  | [STDOUT] {
 0|pastash  |   "cpu": 1.50927734375,
-0|pastash  |   "pps": 1.996651754871111,
+0|pastash  |   "pps": 101.996651754871111,
+0|pastash  |   "mean": 141.236352751854155,
 0|pastash  |   "message": "WARNING!"
 0|pastash  |   "timestamp": "2018-01-02T17:33:44.737Z",
 0|pastash  | }
 ```
+![image](https://user-images.githubusercontent.com/1423657/34494020-b8ba1f8c-efee-11e7-8294-a10f584b1094.png)
