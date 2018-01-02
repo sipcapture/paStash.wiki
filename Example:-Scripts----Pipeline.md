@@ -1,5 +1,6 @@
 # Pipeline Scripts
 paStash can serve all sorts of script emitting JSON objects for distribution and post-processing.
+In this example, we'll use the input of ```ppsguard``` to power a ```gauge``` using the ```statsd``` protocol.
 
 ##### scola-pastash _(colander)_
 ```
@@ -16,6 +17,12 @@ filter {
 
 output {
   studout {}
+  statsd {
+      host => localhost
+      port => 8125
+      metric_type => gauge
+      metric_key => pps
+    }
 }
 ```
 
