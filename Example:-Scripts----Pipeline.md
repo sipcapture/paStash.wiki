@@ -80,7 +80,7 @@ output {
 apps:
  - script: ppsguard
    name: 'ppsguard'
-   args: ['--interface', 'eth0', '--max_pps=1', '--limit_every', 'second', '--udp', '127.0.0.1:18911']
+   args: ['--interface', 'eth0', '--max_pps', '1', '--limit_every', 'second', '--udp', '127.0.0.1:18911']
  - script: pastash
    name: 'pastash_pps'
    watch: true
