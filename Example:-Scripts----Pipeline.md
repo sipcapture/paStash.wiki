@@ -80,10 +80,11 @@ output {
 apps:
  - script: ppsguard
    name: 'ppsguard'
-   args: ['--interface', 'eth0', '--max_pps', '1', '--limit_every', 'second', '--udp', '127.0.0.1:18911']
+   autorestart: true
+   args: ['--interface', 'eth0', '--max_pps', '100', '--limit_every', 'second', '--udp', '127.0.0.1:18911']
  - script: pastash
    name: 'pastash_pps'
-   watch: true
+   autorestart: true
    args: ['--config_file=/opt/pastash/ppsguard.conf']
 ```	   
 ##### start the new services:
