@@ -49,7 +49,7 @@ ppsguard --max_pps=100 --interface eth0 --udp 127.0.0.1:1234
 # PPS to Splunk using PM2
 This example will produce PPS/CPU metrics using ```ppsguard``` and ship them to Splunk using ```pastash```
 
-### Server
+### Pastash
 ##### create new pastash pipeline config at ```/opt/pastash/ppsguard.conf```
 ```
 	input {
@@ -74,37 +74,25 @@ This example will produce PPS/CPU metrics using ```ppsguard``` and ship them to 
 	  }
 	}
 ```
-##### create pm2 init file for ```pastash``` in ```/opt/pastash/pastash_pps.yml"```
+### PM2
+##### create pm2 init file for ```ppsguard``` and ```pastash_pps``` in ```/opt/pastash/ppsguard_init.yml```
 ```yml
 apps:
-  - script   : pastash
-    name: 'pastash_pps'
-    watch: true
-    args: ['--config_file=/opt/pastash/ppsguard.conf']
-```	   
-##### start the new pastash service:
-```
-pm2 start /opt/pastash/pastash_pps.yml
-```	
-##### verify the service:
-```
-pm2 show pastash_pps
-```	
-### Client
-##### create pm2 init file for ```ppsguard``` in ```/opt/pastash/ppsguard.yml```
-```yml
-apps:
- - script   : ppsguard
+ - script: ppsguard
    name: 'ppsguard'
-    args: ['--interface', 'eth0', '--max_pps=1', '--max_cpu=2', '--limit_every', 'second', '--udp', '127.0.0.1:18911']
+   args: ['--interface', 'eth0', '--max_pps=1', '--limit_every', 'second', '--udp', '127.0.0.1:18911']
+ - script: pastash
+   name: 'pastash_pps'
+   watch: true
+   args: ['--config_file=/opt/pastash/ppsguard.conf']
 ```	   
-##### start the new pastash service:
+##### start the new services:
 ```
-pm2 start /opt/pastash/ppsguard.yml
+pm2 start /opt/pastash/ppsguard_init.yml
 ```	
 ##### verify the service:
 ```
-pm2 show ppsguard
+pm2 list
 ```	
 
 
