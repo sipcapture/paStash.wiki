@@ -52,27 +52,27 @@ This example will produce PPS/CPU metrics using ```ppsguard``` and ship them to 
 ### Pastash
 ##### create new pastash pipeline config at ```/opt/pastash/ppsguard.conf```
 ```
-	input {
-	  udp {
-	    host => 127.0.0.1
-	    port => 18911
-	  }
-	}
+input {
+  udp {
+    host => 127.0.0.1
+    port => 18911
+  }
+}
 
-	filter {
-	  json_fields {}
-	}
+filter {
+  json_fields {}
+}
 
-	output {
-	  splunk {
-	    token => "XXX-YYY-ZZZ"
-	    source => "ppsGuard"
-	    index => "your-lovely-index"
-	    sourcetype => "_json"
-	    splunk_url => "https://your-own-id.splunkcloud.com:443/services/collector/event"
-	    flat => true
-	  }
-	}
+output {
+  splunk {
+    token => "XXX-YYY-ZZZ"
+    source => "ppsGuard"
+    index => "your-lovely-index"
+    sourcetype => "_json"
+    splunk_url => "https://your-own-id.splunkcloud.com:443/services/collector/event"
+    flat => true
+  }
+}
 ```
 ### PM2
 ##### create pm2 init file for ```ppsguard``` and ```pastash_pps``` in ```/opt/pastash/ppsguard_init.yml```
