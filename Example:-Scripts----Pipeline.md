@@ -47,8 +47,10 @@ ppsguard --max_pps=100 --interface eth0 --udp 127.0.0.1:1234
 ------------
 
 # PPS to Splunk using PM2
+This example will produce PPS/CPU metrics using ```ppsguard``` and ship them to Splunk using ```pastash```
 
-#### create new pastash config at ```/opt/pastash/ppsguard.conf```
+### Server
+#### create new pastash pipeline config at ```/opt/pastash/ppsguard.conf```
 ```
 	input {
 	  udp {
@@ -72,7 +74,7 @@ ppsguard --max_pps=100 --interface eth0 --udp 127.0.0.1:1234
 	  }
 	}
 ```
-#### create file in ```/opt/pastash/pastash_pps.yml"```
+#### create pm2 init file for pastash in ```/opt/pastash/pastash_pps.yml"```
 ```yml
 apps:
   - script   : pastash
