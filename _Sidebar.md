@@ -3,6 +3,7 @@
 * [Docs](https://github.com/sipcapture/paStash/tree/master/docs)
 * [Commons](https://github.com/sipcapture/paStash/wiki/Common)
 * [Installation](https://github.com/sipcapture/paStash/wiki/pastash-service)
+* [Auto-Startup](https://github.com/sipcapture/paStash/wiki/pastash-service#running-as-node-service]
 * [Plugins](https://github.com/sipcapture/paStash/blob/master/README.md#plugins-list)
 
 ##### Distribution
