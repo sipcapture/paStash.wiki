@@ -50,6 +50,15 @@ apps:
 pm2 start /path/to/pastash.yml
 ```
 
+#### Save PM2 Process Config
+```
+pm2 save
+```
+#### Enable PM2 Startup Script for your OS (autodetect)
+```
+pm2 startup
+```
+
 ----------
 ### FOREVER
 
