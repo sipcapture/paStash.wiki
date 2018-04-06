@@ -22,7 +22,14 @@ output {
       port => 8125
       metric_type => gauge
       metric_key => pps
-    }
+  }
+  influxdb {
+      host => localhost
+      port => 8089
+      protocol => udp
+      metric_type => counter
+      metric_key => pps
+  }
 }
 ```
 
