@@ -26,6 +26,7 @@
   * [AVAYA SM Logs](https://github.com/sipcapture/paStash/wiki/Example:-AVAYA-Logs)
   * [SONUS SBC Logs](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Logs)
   * [RTPProxy Logs](https://github.com/sipcapture/paStash/wiki/Example:-RTPProxy-Logs)
+  * [OpenSIPS/Kamailio CDRs](https://github.com/sipcapture/paStash/wiki/Example:-SER-CDRS-to-HEP)
   * [GENERIC CSV CDRs](https://github.com/sipcapture/paStash/wiki/Example:-CDR-to-HEP)
   * [HEPIC HSP CDRs](https://github.com/sipcapture/paStash/wiki/Example:-HEPIC-HSP#hepic-hsp-cdr)
   * [HEPIC HSP Stats](https://github.com/sipcapture/paStash/wiki/Example:-HEPIC-HSP#hepic-hsp-stats)
