@@ -24,7 +24,8 @@ port = 18909
 ```
 
 ## Collector Recipe
-Save the following recipe to a file: ```/opt/pastash/etc/hsp_cdr.conf``
+Save the following recipe to a file: `/opt/pastash/etc/hsp_cdr.conf`
+
 ```
 input {
   udp {
