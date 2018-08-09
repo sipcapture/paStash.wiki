@@ -24,7 +24,14 @@ output {
       metric_type => increment
       metric_key => nginx.request
     }
-  }
+  } else if [type] == apache {
+    statsd {
+      host => localhost
+      port => 8125
+      metric_type => increment
+      metric_key => apache.request
+    }
+ }
 }
 ````
 
