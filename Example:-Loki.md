@@ -18,7 +18,6 @@ input {
 }
 
 output {
-  stdout {}
   loki {
     host => localhost
     port => 3100
