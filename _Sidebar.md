@@ -11,6 +11,8 @@
   * [AMQP](https://github.com/sipcapture/paStash/wiki/Example:-File-to-AMQP)
   * [NSQ](https://github.com/sipcapture/paStash/wiki/Example:-Stdin-to-NSQ)
 
+##### Logging
+  * [LOKI](https://github.com/sipcapture/paStash/wiki/Example:-Loki)
 
 ##### Examples
   * [HTTP -> HTTP](https://github.com/sipcapture/paStash/wiki/Example:-HTTP-relay)
