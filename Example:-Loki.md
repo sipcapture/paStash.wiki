@@ -13,7 +13,7 @@ In this super simple recipe we'll use the file input and loki output & save _(pa
 ```
 input {
   file {
-    path => "/var/log/auth.log"
+    path => "/var/log/*.log"
   }
 }
 
@@ -30,4 +30,16 @@ output {
 #### Usage
 ```
 ./bin/pastash --config_file=/path/to/pastash_loki.json
+```
+
+
+## Docker
+For those using Docker there's a ready to go container for Loki output
+```
+pastash:
+    image: qxip/pastash-loki
+    container_name: pastash
+    volumes:
+      - ./conf/pastash_loki.json:/pastash.conf
+      - /var/log:/var/log:ro
 ```
