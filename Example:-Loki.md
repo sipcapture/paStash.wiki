@@ -9,7 +9,7 @@ Install paStash next-gen and the Loki output plugin globally using npm:
 ```
 
 #### Recipe
-In this super simple recipe we'll use the file input and loki output & save _(path/to/pastash_loki.json)_
+In this super simple recipe we'll use the file input and loki output 
 ```
 input {
   file {
@@ -26,10 +26,11 @@ output {
 }
 ```
 
+Once ready, save to your preferred location _(ie: /etc/pastash_loki.json)_
 
 #### Usage
 ```
-./bin/pastash --config_file=/path/to/pastash_loki.json
+./bin/pastash --config_file=/etc/pastash_loki.json
 ```
 
 
