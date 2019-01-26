@@ -11,7 +11,7 @@ sudo npm install -g @pastash/pastash @pastash/filter_command @pastash/command_ma
 Command filters are pluggable pipeline functions users can inject in their logic using npm modules. By default they provide useful aggregation functions from the `aggro` module, easily extensible with the use of custom plugins for custom tasks outside of the mainline, keeping everything simple and smoothly intersected.
 
 ###### Command Example:
-```
+```javascript
   .filter('method', 'INVITE')
   .groupBy('response')
   .divide('timestamp',1000,data)
@@ -48,8 +48,33 @@ output {
 
 #### Feed it!
 The following input should transverse the command pipeline and return all changes to the output:
-```
+
+###### STDIN
+```javascript
 [{ "sex": "male", "age": 35, "eyes": 2 },{ "sex": "female", "age": 38, "eyes": 2 },{ "sex": "male", "age": 29, "eyes": 2 }]
+```
+###### STDOUT
+```javascript
+[STDOUT] {
+  "key": null,
+  "values": [
+    {
+      "sex": "male",
+      "age": 17.5,
+      "eyes": 4
+    },
+    {
+      "sex": "female",
+      "age": 19,
+      "eyes": 4
+    },
+    {
+      "sex": "male",
+      "age": 14.5,
+      "eyes": 4
+    }
+  ]
+}
 ```
 
 ##### TO BE CONTINUED
