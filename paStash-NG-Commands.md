@@ -19,7 +19,9 @@ Command filters are pluggable pipeline functions users can inject in their logic
 ```
 
 ## Usage
-In order to understand the potential usage of `command` filters in paStash we'll create a [custom command plugin](https://github.com/lmangani/pastash_plugins/blob/master/commands/command_math/command_math.js) providing a dummy `divide` and `multiply` set of commands to our pipeline. _This could be anything useful instead!_
+In order to understand the potential usage of `command` filters in paStash we'll create a [custom command plugin](https://github.com/lmangani/pastash_plugins/blob/master/commands/command_math/command_math.js) providing a dummy `divide` and `multiply` set of commands to our pipeline. 
+
+_This could be anything useful instead!_
 
 Create your own plugin, or use the default example at `@pastash/command_math` for this execution.
 
