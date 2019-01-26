@@ -2,7 +2,9 @@
 This WIP outlines the nature of paStash commands and their general usage.
 
 ### What?
-Command filters are pluggable pipeline functions users can inject in their logic using npm modules. Example:
+Command filters are pluggable pipeline functions users can inject in their logic using npm modules. By default they provide useful aggregation functions from the `aggro` module, easily extensible with the use of custom plugins for custom tasks outside of the mainline, keeping everything simple and smoothly intersected.
+
+###### Command Example:
 ```
   .filter('method', 'INVITE')
   .groupBy('response')
