@@ -33,7 +33,10 @@ output {
   stdout {}
 }
 ```
-
-When executed, the command will apply any number of transformations and return the results to the next step.
+#### Feed it!
+The following input should transverse the command pipeline and return all changes to the output:
+```
+[{ "sex": "male", "age": 35, "eyes": 2 },{ "sex": "female", "age": 38, "eyes": 2 },{ "sex": "male", "age": 29, "eyes": 2 }]
+```
 
 ##### TO BE CONTINUED
