@@ -2,7 +2,7 @@
 This WIP outlines the nature of paStash commands and their general usage.
 
 ### What?
-Commands are pluggable pipeline functions users can inject in their logic using npm modules. Example:
+Command filters are pluggable pipeline functions users can inject in their logic using npm modules. Example:
 ```
   .filter('method', 'INVITE')
   .groupBy('response')
@@ -11,7 +11,9 @@ Commands are pluggable pipeline functions users can inject in their logic using 
 ```
 
 ## Usage
-In order to understand the potential usage we'll create a simple pipeline applying multiple cascading actions to an array of objects.
+In order to understand the potential usage of `command` filters we'll create a [simple custom plugin](https://github.com/lmangani/pastash_plugins/blob/master/commands/command_math/command_math.js) providing a `divide` and `multiply` set of commands to our pipeline.
+
+The custom plugin (and any other) will be loaded at runtime via the `plugins` property of our filter:
 
 ```
 input {
@@ -31,3 +33,7 @@ output {
   stdout {}
 }
 ```
+
+When executed, the command will apply any number of transformations and return the results to the next step.
+
+##### TO BE CONTINUED
