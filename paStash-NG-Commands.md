@@ -1,6 +1,12 @@
 ## paStash Commands
 This WIP outlines the nature of paStash commands and their general usage.
 
+##### Requirements
+The following modules are required to run this example:
+```
+sudo npm install -g @pastash/pastash @pastash/filter_command @pastash/command_math
+```
+
 ### What?
 Command filters are pluggable pipeline functions users can inject in their logic using npm modules. By default they provide useful aggregation functions from the `aggro` module, easily extensible with the use of custom plugins for custom tasks outside of the mainline, keeping everything simple and smoothly intersected.
 
@@ -13,15 +19,11 @@ Command filters are pluggable pipeline functions users can inject in their logic
 ```
 
 ## Usage
-In order to understand the potential usage of `command` filters in paStash we'll create a [custom command plugin](https://github.com/lmangani/pastash_plugins/blob/master/commands/command_math/command_math.js) providing a dummy `divide` and `multiply` set of commands to our pipeline. _This could be anything_
+In order to understand the potential usage of `command` filters in paStash we'll create a [custom command plugin](https://github.com/lmangani/pastash_plugins/blob/master/commands/command_math/command_math.js) providing a dummy `divide` and `multiply` set of commands to our pipeline. _This could be anything useful instead!_
 
-##### Requirements
-The following modules are required to run this example:
-```
-sudo npm install -g @pastash/pastash @pastash/filter_command @pastash/command_math
-```
+Create your own plugin, or use the default example at `@pastash/command_math` for this execution.
 
-Proceed to create a pipeline using your preferred in/out combination. Our custom plugin (and any other) will be loaded at runtime via the `plugins` property of the `command` filter:
+Once ready, create a pipeline using your preferred in/out combination. Our custom plugin (alongside any other plugin) will be loaded at runtime via the `plugins` property of the `command` filter:
 
 ```
 input {
