@@ -13,7 +13,13 @@ Command filters are pluggable pipeline functions users can inject in their logic
 ## Usage
 In order to understand the potential usage of `command` filters we'll create a [simple custom plugin](https://github.com/lmangani/pastash_plugins/blob/master/commands/command_math/command_math.js) providing a `divide` and `multiply` set of commands to our pipeline.
 
-The custom plugin (and any other) will be loaded at runtime via the `plugins` property of our filter:
+##### Requirements
+The following modules are required to run this example:
+```
+sudo npm install -g @pastash/pastash @pastash/filter_command @pastash/command_math
+```
+
+Proceed to create a pipeline using your preferred in/out combination. Our custom plugin (and any other) will be loaded at runtime via the `plugins` property of the `command` filter:
 
 ```
 input {
@@ -33,6 +39,7 @@ output {
   stdout {}
 }
 ```
+
 #### Feed it!
 The following input should transverse the command pipeline and return all changes to the output:
 ```
