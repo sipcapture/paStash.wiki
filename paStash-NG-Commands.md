@@ -36,7 +36,7 @@ filter {
   json_fields {}
   command {
     debug => false
-    cmd => ".divide('age',2,data).multiply('eyes',2,data).data(data)"
+    cmd => ".divide('age',2,data).multiply('eyes',2,data)"
     plugins => ['@pastash/command_chain','@pastash/command_math']
   }
 }
