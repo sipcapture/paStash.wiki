@@ -15,7 +15,6 @@ Command filters are pluggable pipeline functions users can inject in their logic
   .filter('method', 'INVITE')
   .groupBy('response')
   .divide('timestamp',1000,data)
-  .data(data)
 ```
 
 ## Usage
