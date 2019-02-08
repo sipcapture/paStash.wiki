@@ -35,6 +35,17 @@ output {
 }
 ````
 
+Example 2: compute an undefined field based on a condition.
+````
+  if [correlation_id] miss "undefined" {
+    compute_field {
+      field => correlation_id
+      value => '#{callid}'
+    }
+  }
+````
+
+
 As in logstash, you can use complex conditions: ``if [loglevel] == "ERROR" and [deployment] == "production" {``
 
 You can use the following comparison operators:
