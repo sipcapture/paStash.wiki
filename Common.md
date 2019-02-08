@@ -35,17 +35,6 @@ output {
 }
 ````
 
-Example 2: compute an undefined field based on a condition.
-````
-  if [correlation_id] miss "undefined" {
-    compute_field {
-      field => correlation_id
-      value => '#{callid}'
-    }
-  }
-````
-
-
 As in logstash, you can use complex conditions: ``if [loglevel] == "ERROR" and [deployment] == "production" {``
 
 You can use the following comparison operators:
@@ -59,6 +48,17 @@ The supported unary operators are: ``!``.
 
 Conditions can be long and complex. You can use ``if``, ``elsif``, ``else``. Conditions can contain other expressions, you can negate expressions with !, and you can group them with parentheses (...).
 
+Interpolation
+---
+Undefined fields can be detected with the `miss` operator against a user defined value, default `undefined`
+````
+  if [correlation_id] miss "undefined" {
+    compute_field {
+      field => correlation_id
+      value => '#{callid}'
+    }
+  }
+````
 
 Interpolation
 ---
