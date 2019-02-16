@@ -27,6 +27,25 @@ output {
   }
 }
 ```
+#### Grafana Hosted
+When using the Grafana Hosted Loki, use this format as template: 
+```
+input {
+  file {
+    path => "/var/log/*"
+  }
+}
+
+output {
+  loki {
+    basic_auth_password => "some_very_secure_password_hash_here"
+    basic_auth_user => "1234"
+    host => "logs-us-west1.grafana.net"
+    port => 80
+    path => "/api/prom/push"
+  }
+}
+```
 
 Once ready, save to your preferred location _(ie: /etc/pastash_loki.json)_
 
