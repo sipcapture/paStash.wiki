@@ -19,7 +19,7 @@ Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.co
 ```
 input {
   file {
-    path => "/var/log/sonus-webui.log"
+    path => "/var/log/sonus-log.TRC"
     #    start_index => 0
   }
 }
