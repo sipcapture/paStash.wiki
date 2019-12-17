@@ -40,6 +40,7 @@ output {
 ./bin/pastash --config_file=/path/to/pastash_sonus.conf
 ```
 
+<!--
 ### Raw Logs
 ```
 [2017-07-27 10:46:40,281] 5993 0001 com.sonus.sbc.sip DEBUG (TransportLayer.cpp:733) - 0x41828600 sending from [10.3.2.1]:38058 to [10.5.4.3]:5060 GCID=2115, size=1038 over 00TCP25063-38058 attempt(1) (If:14031) ln(828):
@@ -51,3 +52,5 @@ OUTBOUND SIP
 INBOUND SIP
 ...
 ```
+
+-->
