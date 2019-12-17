@@ -2,15 +2,20 @@
 This example recipe parse, reassemble and convert Sonus SBC logs back into IP/SIP/HEP types, shipped to a HEP Capture Server such as HOMER, for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
 
 ### Dependencies
-paStash needs the following additional modules installed before execution:
+paStash needs to be installed before execution:
+#### NPM
+```
+npm install -g pastash
+```
+#### Manually
 ```
 # git clone https://github.com/sipcapture/paStash
 # cd paStash/
 # npm install
-# npm install moment
 ```
 
 ## Recipe
+Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.conf`
 ```
 input {
   file {
