@@ -14,7 +14,7 @@ The ```hsp``` paStash module implements support for decoding its bencode-style f
 # npm install
 ```
 
-### HEPIC settings
+### HEPIC settings _(picserver.ini)_
 ```
 [cdr]
 enable = true
