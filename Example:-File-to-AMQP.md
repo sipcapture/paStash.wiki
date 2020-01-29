@@ -1,4 +1,4 @@
-## ZMQ
+## AMQP
 PaStash natively support [AMQP exchange](https://www.rabbitmq.com/tutorials/amqp-concepts.html) such as [RabbitMQ](http://www.rabbitmq.com/) _(required)_ for distribution and queuing of data and messages.
 
 #### Log Agent(s)
@@ -10,12 +10,14 @@ input {
   }
 }
 
-amqp {
+output {
+  amqp {
     host => log_server
     port => 5672
     exchange_name => pastash
     topic => test
   }
+}
 ```
 
 
