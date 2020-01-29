@@ -37,3 +37,32 @@ output {
   stdout {}
 }
 ```
+
+
+#### Multiple AMQP Exchanges
+Send messages with topic ```test``` on exchange ```pastash```
+```
+input {
+  file {
+    path => "/var/log/nginx/access.log"
+  }
+}
+
+output {
+  if [type] == nginx {
+    amqp {
+      host => log_server_1
+      port => 5672
+      exchange_name => pastash
+      topic => test
+    }
+  } else {
+    amqp {
+      host => log_server_2
+      port => 5672
+      exchange_name => pastash
+      topic => test
+    }
+  }
+}
+```
