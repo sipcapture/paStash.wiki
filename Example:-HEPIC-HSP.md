@@ -5,13 +5,7 @@ The ```hsp``` paStash module implements support for decoding its bencode-style f
 #### Installation
 ##### npm
 ```
-# sudo npm install -g pastash
-```
-##### git (manual)
-```
-# git clone https://github.com/sipcapture/paStash
-# cd paStash/
-# npm install
+# sudo npm install -g @pastash/pastash @pastash/filter_app_hsp
 ```
 
 ### HEPIC settings _(picserver.ini)_
@@ -44,6 +38,7 @@ filter {
 }
 
 output {
+  stdout {}
   elasticsearch {
     index_prefix => 'cdr_#{gid}'
     data_type => 'cdr'
