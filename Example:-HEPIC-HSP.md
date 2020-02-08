@@ -5,7 +5,7 @@ The ```hsp``` paStash module implements support for decoding its bencode-style f
 #### Installation
 ##### npm
 ```
-# sudo npm install -g @pastash/pastash @pastash/filter_app_hsp
+# sudo npm install --unsafe-perm -g @pastash/pastash @pastash/filter_app_hsp
 ```
 
 ### HEPIC settings _(picserver.ini)_
