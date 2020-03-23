@@ -2,7 +2,7 @@
 
 #### NPM Install
 ```
-sudo npm install -g pastash
+sudo npm install -g @pastash/pastash
 ```
 
 #### GIT Install (latest)
