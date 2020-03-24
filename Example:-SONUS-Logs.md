@@ -114,7 +114,7 @@ output {
   }
 }
 ```
-
+### Syslog Receiver
 As an alternative, Syslog can be used to receive TCP logs from the Sender:
 ````
 input {
