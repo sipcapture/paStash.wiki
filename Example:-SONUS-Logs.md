@@ -62,3 +62,52 @@ INBOUND SIP
 ```
 
 -->
+
+
+## Streaming Version
+
+### Sender/Forwarder
+On the Log originating SBC (10.0.0.2) deploy the following paStash sender:
+```
+input {
+  file {
+    path => "/var/log/sonus-log-*.TRC"
+    #    start_index => 0
+  }
+}
+
+output {
+  udp {
+    host => 10.0.0.2
+    port => 9099
+  }
+}
+
+```
+
+### Receiver
+On the receiving end (10.0.0.2) deploy the following paStash receiver:
+```
+input {
+  udp {
+    host => 0.0.0.0
+    port => 9099
+  }
+}
+
+filter {
+  app_sonuslog {}
+}
+
+output {
+  if [rcinfo] != 'undefined' {
+        hep {
+          host => '127.0.0.1'
+          port => 9063
+          hep_id => 2222
+          hep_type => 1
+        }
+  }
+}
+```
+
