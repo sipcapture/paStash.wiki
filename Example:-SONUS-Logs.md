@@ -5,14 +5,9 @@ This example recipe parse, reassemble and convert Sonus SBC (TRC) logs back into
 NodeJS 8.x+ and paStash need to be installed before execution:
 #### NPM
 ```
-npm install -g pastash
+# sudo npm install --unsafe-perm -g @pastash/pastash @pastash/filter_app_sonus
 ```
-#### Manually
-```
-# git clone https://github.com/sipcapture/paStash
-# cd paStash/
-# npm install
-```
+
 
 ## Recipe
 Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.conf`
@@ -29,6 +24,7 @@ filter {
 }
 
 output {
+  stdout{}
   if [rcinfo] != 'undefined' {
         hep {
           host => '127.0.0.1'
@@ -42,7 +38,7 @@ output {
 
 ## Usage
 ```
-./bin/pastash --config_file=/path/to/pastash_sonus.conf
+pastash --config_file=/path/to/pastash_sonus.conf
 ```
 
 <!--
