@@ -115,3 +115,14 @@ output {
 }
 ```
 
+As an alternative, Syslog can be used to receive TCP logs from the Sender:
+````
+input {
+  udp {
+    host => 0.0.0.0
+    port => 9514
+    type => syslog
+  }
+}
+```
+
