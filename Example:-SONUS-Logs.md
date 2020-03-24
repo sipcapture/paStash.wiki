@@ -1,5 +1,8 @@
 <img src="https://ribboncommunications.com/themes/custom/ribbon/images/logo.png">
 
+![image](https://user-images.githubusercontent.com/1423657/77471402-8222b200-6e12-11ea-8492-4d72be1930a1.png)
+
+
 ## RIBBON/SONUS Logs
 This example recipe parse, reassemble and convert Ribbon/Sonus SBC (TRC) logs back into IP/SIP/HEP types, received as Syslog TCP and shipped back to a HEP Capture Server such as HOMER or HEPIC for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
 
