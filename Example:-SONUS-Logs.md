@@ -4,6 +4,7 @@
 This example recipe parse, reassemble and convert Ribbon/Sonus SBC (TRC) logs back into IP/SIP/HEP types, received as Syslog TCP and shipped back to a HEP Capture Server such as HOMER or HEPIC for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
 
 ### Dependencies
+* Sonus SBC _(ie: SBC 5400)_
 * NodeJS 10.x+ and paStash need to be installed before execution
 
 
@@ -12,8 +13,7 @@ This example recipe parse, reassemble and convert Ribbon/Sonus SBC (TRC) logs ba
 # sudo npm install --unsafe-perm -g @pastash/pastash @pastash/filter_app_sonuslog
 ```
 
-
-## Recipe
+## PaStash Recipe
 Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.conf`
 
 ```
@@ -61,3 +61,12 @@ INBOUND SIP
 ```
 
 -->
+
+## SBC Configuration
+Configure your Ribbon/Sonus SBC to emit TCP Syslog events towards our Receiver following this [official guide](https://support.sonus.net/display/SBXDOC82/Platform+Rsyslog+-+Servers)
+
+* On the SBC main screen, browse to *All > OAM > Event Log > Platform Rsyslog > Servers*.
+* Edit the parameters for `Server1` pointing to the `IP`:`PORT` of your paStash instance.
+
+![image](https://user-images.githubusercontent.com/1423657/77470486-0a07bc80-6e11-11ea-9575-d15a6f210fcf.png)
+
