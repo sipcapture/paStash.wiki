@@ -2,7 +2,9 @@
 This example recipe parse, reassemble and convert Sonus SBC (TRC) logs back into IP/SIP/HEP types, shipped to a HEP Capture Server such as HOMER, for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
 
 ### Dependencies
-NodeJS 8.x+ and paStash need to be installed before execution:
+* NodeJS 10.x+ and paStash need to be installed before execution
+
+
 #### NPM
 ```
 # sudo npm install --unsafe-perm -g @pastash/pastash @pastash/filter_app_sonus
