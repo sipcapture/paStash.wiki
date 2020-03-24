@@ -1,6 +1,6 @@
 <img src="https://ribboncommunications.com/themes/custom/ribbon/images/logo.png">
 
-![image](https://user-images.githubusercontent.com/1423657/77471402-8222b200-6e12-11ea-8492-4d72be1930a1.png)
+<img src="https://user-images.githubusercontent.com/1423657/77471402-8222b200-6e12-11ea-8492-4d72be1930a1.png" width=600>
 
 
 ## RIBBON/SONUS Logs
