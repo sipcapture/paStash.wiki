@@ -14,6 +14,11 @@ This example recipe parse, reassemble and convert Ribbon/Sonus SBC (TRC) logs ba
 ```
 
 ## PaStash Recipe
+
+* `syslog` input on port `9514`
+* `sonus` filter
+* `hep` output to port `9063`
+
 Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.conf`
 
 ```
@@ -46,6 +51,8 @@ output {
 ```
 pastash --config_file=/path/to/pastash_sonus.conf
 ```
+
+To configure as a service, please follow [this guide](https://github.com/sipcapture/paStash/wiki/pastash-service#running-as-node-service)
 
 <!--
 ### Raw Logs
