@@ -1,5 +1,7 @@
-## SONUS Logs
-This example recipe parse, reassemble and convert Sonus SBC (TRC) logs back into IP/SIP/HEP types, shipped to a HEP Capture Server such as HOMER, for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
+<img src="https://ribboncommunications.com/themes/custom/ribbon/images/logo.png">
+
+## RIBBON/SONUS Logs
+This example recipe parse, reassemble and convert Ribbon/Sonus SBC (TRC) logs back into IP/SIP/HEP types, shipped to a HEP Capture Server such as HOMER or HEPIC for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
 
 ### Dependencies
 * NodeJS 10.x+ and paStash need to be installed before execution
