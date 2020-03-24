@@ -68,5 +68,4 @@ Configure your Ribbon/Sonus SBC to emit TCP Syslog events towards our Receiver f
 * On the SBC main screen, browse to *All > OAM > Event Log > Platform Rsyslog > Servers*.
 * Edit the parameters for `Server1` pointing to the `IP`:`PORT` of your paStash instance.
 
-![image](https://user-images.githubusercontent.com/1423657/77470486-0a07bc80-6e11-11ea-9575-d15a6f210fcf.png)
-
+![image](https://user-images.githubusercontent.com/1423657/77470669-5b17b080-6e11-11ea-88fe-149b0e1928b2.png)
