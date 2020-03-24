@@ -42,6 +42,7 @@ npm install -g pm2
 ```
 apps:
   - script   : bin/pastash
+    name: 'pastash-logs' 
     args: ['--config_file=/opt/pastash.conf']
 ```
 
