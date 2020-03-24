@@ -7,12 +7,15 @@ This example recipe parse, reassemble and convert Sonus SBC (TRC) logs back into
 
 #### NPM
 ```
-# sudo npm install --unsafe-perm -g @pastash/pastash @pastash/filter_app_sonus
+# sudo npm install --unsafe-perm -g @pastash/pastash @pastash/filter_app_sonuslog
 ```
 
 
 ## Recipe
 Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.conf`
+
+* To read an existing file from the beginning, uncomment the `start_index` option
+
 ```
 input {
   file {
@@ -22,7 +25,7 @@ input {
 }
 
 filter {
-  app_sonus {}
+  app_sonuslog {}
 }
 
 output {
@@ -30,7 +33,7 @@ output {
   if [rcinfo] != 'undefined' {
         hep {
           host => '127.0.0.1'
-          port => 9060
+          port => 9063
           hep_id => 2222
           hep_type => 1
         }
