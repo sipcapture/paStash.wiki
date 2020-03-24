@@ -63,6 +63,10 @@ INBOUND SIP
 
 -->
 
+-------------------
+
+
+<img src="https://ribboncommunications.com/themes/custom/ribbon/images/logo.png">
 
 ## Streaming Version
 
