@@ -19,7 +19,7 @@ This example recipe parse, reassemble and convert Ribbon/Sonus SBC (TRC) logs ba
 ## PaStash Recipe
 
 * `syslog` input on port `9514`
-* `sonus` filter
+* `sonus` filter to parse TRC events
 * `hep` output to port `9063`
 
 Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.conf`
