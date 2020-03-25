@@ -1,6 +1,5 @@
 <img src="https://ribboncommunications.com/themes/custom/ribbon/images/logo.png">
 
-<img src="https://user-images.githubusercontent.com/1423657/77471402-8222b200-6e12-11ea-8492-4d72be1930a1.png" width=600>
 
 
 ## RIBBON/SONUS Logs
@@ -71,11 +70,13 @@ INBOUND SIP
 ```
 
 -->
+<img src="https://user-images.githubusercontent.com/1423657/77471402-8222b200-6e12-11ea-8492-4d72be1930a1.png" width=600>
 
 ## SBC Configuration
-Configure your Ribbon/Sonus SBC to emit TCP Syslog events towards our Receiver following this [official guide](https://support.sonus.net/display/SBXDOC82/Platform+Rsyslog+-+Servers)
+[Configure](https://support.sonus.net/display/SBXDOC82/Platform+Rsyslog+-+Servers) your Ribbon/Sonus SBC to emit [TCP Syslog](https://support.sonus.net/display/SBXDOC82/Platform+Rsyslog+-+Servers) events towards our paStash receiver.
 
-* On the SBC main screen, browse to *All > OAM > Event Log > Platform Rsyslog > Servers*.
+* On the SBC main screen, browse to:
+  * All > OAM > Event Log > Platform Rsyslog > Servers
 * Edit the parameters for `Server1` pointing to the `IP`:`PORT` of your paStash instance.
 
 ![image](https://user-images.githubusercontent.com/1423657/77470669-5b17b080-6e11-11ea-88fe-149b0e1928b2.png)
