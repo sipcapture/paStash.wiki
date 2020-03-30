@@ -72,8 +72,13 @@ output {
 ```
 
 #### Queue Forwarder
+Install the AMQP plugins for `@pastash/pastash` before proceeding
+```
+sudo npm install -g @pastash/output_amqp @pastash/input_amqp
+```
 
 ###### Sender
+Setup Sender to receive HEP/UDP and ship to AMQP
 ```
 input {
   udp {
@@ -92,6 +97,7 @@ output {
 }
 ```
 ###### Receiver
+Setup Receiver to receive AMQP and ship HEP/UDP
 ```
 input {
   amqp {
