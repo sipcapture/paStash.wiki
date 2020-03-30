@@ -7,6 +7,7 @@ Pastash can be leveraged as a simple stateless HEP UDP/TCP Switch and Multi-Plex
 ```
 
 #### Recipes
+#### Raw Forwarding
 ##### UDP Forwarder
 ```
 input {
@@ -70,7 +71,7 @@ output {
 }
 ```
 
-##### Hybrid Forwarder
+#### Queue Forwarder
 
 ###### Sender
 ```
