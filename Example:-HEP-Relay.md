@@ -69,3 +69,42 @@ output {
   }
 }
 ```
+
+##### Hybrid Forwarder
+
+###### Sender
+```
+input {
+  udp {
+    host => 127.0.0.1
+    port => 9060
+  }
+}
+
+output {
+  amqp {
+    host => amqp_server
+    port => 5672
+    exchange_name => pastash
+    topic => hep
+  }
+}
+```
+###### Receiver
+```
+input {
+  amqp {
+    host => amqp_server
+    port => 5672
+    exchange_name => pastash
+    topic => hep
+  }
+}
+
+output {
+  udp {
+    host => hep_server
+    port => 9060
+  }
+}
+```
