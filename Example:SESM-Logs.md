@@ -1,4 +1,6 @@
-Genband Session Manager (SESM) Logs to Timeseries
+<img src="https://ribboncommunications.com/themes/custom/ribbon/images/logo.png">
+
+Ribbon/Genband Session Manager (SESM) Logs to Timeseries
 ---
 
 This example recipe will parse/reassemble SESM Logs into tagged InfluxDB Timeseries.
