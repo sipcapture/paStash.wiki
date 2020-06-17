@@ -27,6 +27,7 @@
   * [FREESWITCH ESL](https://github.com/sipcapture/paStash/wiki/Example:-FreeSwitch-ESL)
   * [AVAYA SM Logs](https://github.com/sipcapture/paStash/wiki/Example:-AVAYA-Logs)
   * [SONUS SBC Logs](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Logs)
+  * [SESM Logs](https://github.com/sipcapture/paStash/wiki/Example:SESM-Logs)
   * [RTPProxy Logs](https://github.com/sipcapture/paStash/wiki/Example:-RTPProxy-Logs)
   * [OpenSIPS/Kamailio CDRs](https://github.com/sipcapture/paStash/wiki/Example:-SER-CDRS-to-HEP)
   * [GENERIC CSV CDRs](https://github.com/sipcapture/paStash/wiki/Example:-CDR-to-HEP)
