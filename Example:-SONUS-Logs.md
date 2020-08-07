@@ -79,4 +79,9 @@ INBOUND SIP
   * All > OAM > Event Log > Platform Rsyslog > Servers
 * Edit the parameters for `Server1` pointing to the `IP`:`PORT` of your paStash instance.
 
+```
+set oam eventLog typeAdmin trace servers server1 syslogRemoteHost 10.0.0.1 syslogRemotePort 9514 syslogRemoteProtocol TCP
+set oam eventLog typeAdmin trace syslogState enabled
+```
+
 ![image](https://user-images.githubusercontent.com/1423657/77470669-5b17b080-6e11-11ea-88fe-149b0e1928b2.png)
