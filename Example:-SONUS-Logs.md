@@ -51,6 +51,7 @@ output {
 
 #### Timestamping
 If your SBC emits logs with UTC Timestamps instead of USEC strings, use the following additional setting:
+
 `[Tue, 18 Aug 2020 15:23:49 GMT] ERROR <147> 1 2020-08-18T11:23:55.759395-04:00 kvs1-swe-1-access-b SBC ...`
 ```
 filter {
