@@ -49,6 +49,17 @@ output {
 }
 ```
 
+#### Timestamping
+If your SBC emits logs with UTC Timestamps instead of USEC strings, use the following additional setting:
+```
+filter {
+  app_sonuslog {
+    type => 1
+  }
+}
+```
+
+
 ## Usage
 ```
 pastash --config_file=/path/to/pastash_sonus.conf
