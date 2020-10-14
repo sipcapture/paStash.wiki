@@ -42,7 +42,7 @@ output {
     basic_auth_user => "1234"
     host => "logs-us-west1.grafana.net"
     port => 80
-    path => "/api/prom/push"
+    path => "/loki/api/v1/push"
   }
 }
 ```
