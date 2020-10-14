@@ -32,7 +32,7 @@ When using the Grafana Hosted Loki, use this format as template:
 ```
 input {
   file {
-    path => "/var/log/*"
+    path => "/var/log/*.log"
   }
 }
 
