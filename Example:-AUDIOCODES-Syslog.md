@@ -7,11 +7,6 @@ This example recipe parse, reassemble and convert Audiocodes SBC logs back into 
 * Audiocodes Mediant SBC
 * NodeJS 10.x+ and paStash need to be installed before execution
 
-###### Limitations / TODO
-* [x] Parse SIP messages split across different syslog events
-* [ ] Use Timestamp from event tail _(is time UTC?)_
-* [ ] Convert SBC Realm names to IP:PORT _(any events?)_
-* [ ] Convert non SIP logs to HEP 100 _(correlation?)_
 
 #### NPM
 ```
@@ -58,3 +53,11 @@ pastash --config_file=/path/to/pastash_sonus.conf
 ```
 
 To configure as a service, please follow [this guide](https://github.com/sipcapture/paStash/wiki/pastash-service#running-as-node-service)
+
+
+##### Limitations / TODO
+* [x] Parse SIP messages split across different syslog events
+* [ ] Use Timestamp from event tail _(is time UTC?)_
+* [ ] Convert SBC Realm names to IP:PORT _(any events?)_
+* [ ] Convert non SIP logs to HEP 100 _(correlation?)_
+
