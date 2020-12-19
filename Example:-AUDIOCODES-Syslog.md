@@ -40,7 +40,6 @@ filter {
 }
 
 output {
-  stdout{}
   if [rcinfo] != 'undefined' {
         hep {
           host => '127.0.0.1'
