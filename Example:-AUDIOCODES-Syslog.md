@@ -1,4 +1,4 @@
-<img src="https://www.audiocodes.com/media/7974/mediant-800-session-border-controller-sbc.png" width=500>
+<img src="https://www.audiocodes.com/media/7974/mediant-800-session-border-controller-sbc.png" width=300>
 
 ## AUDIOCODES Syslog
 This example recipe parse, reassemble and convert Audiocodes SBC logs back into IP/SIP/HEP types, received as Syslog UDP/TCP and shipped back to a HEP Capture Server such as HOMER or HEPIC for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
