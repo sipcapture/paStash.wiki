@@ -28,9 +28,9 @@ Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.co
 
 ```
 input {
-  tcp {
+  udp {
     host => 0.0.0.0
-    port => 9514
+    port => 514
     type => syslog
   }
 }
