@@ -28,7 +28,7 @@
   * [AVAYA SM Logs](https://github.com/sipcapture/paStash/wiki/Example:-AVAYA-Logs)
   * [SONUS SBC Logs](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Logs)
   * [SONUS SESM Logs](https://github.com/sipcapture/paStash/wiki/Example:SESM-Logs)
-  * [AUDIOCODES Logs](https://github.com/sipcapture/paStash/wiki/Example:Audiocodes-SysLog)
+  * [AUDIOCODES Logs](https://github.com/sipcapture/paStash/wiki/Example:-AUDIOCODES-Syslog)
   * [RTPProxy Logs](https://github.com/sipcapture/paStash/wiki/Example:-RTPProxy-Logs)
   * [OpenSIPS/Kamailio CDRs](https://github.com/sipcapture/paStash/wiki/Example:-SER-CDRS-to-HEP)
   * [GENERIC CSV CDRs](https://github.com/sipcapture/paStash/wiki/Example:-CDR-to-HEP)
