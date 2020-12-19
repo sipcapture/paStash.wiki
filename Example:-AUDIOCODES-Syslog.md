@@ -8,9 +8,9 @@ This example recipe parse, reassemble and convert Audiocodes SBC logs back into 
 * NodeJS 10.x+ and paStash need to be installed before execution
 
 ### Limitations / TODO
-[ ] Parse Timestamp from event tail (is that UTC?)
-[ ] Convert SBC Realm names to IP:PORT (any events?)
-[ ] Convert non SIP logs to HEP 100 (correlation?)
+* [ ] Parse Timestamp from event tail _(is time UTC?)_
+* [ ] Convert SBC Realm names to IP:PORT _(any events?)_
+* [ ] Convert non SIP logs to HEP 100 _(correlation?)_
 
 #### NPM
 ```
