@@ -4,7 +4,7 @@
 This example recipe parse, reassemble and convert Audiocodes SBC logs back into IP/SIP/HEP types, received as Syslog UDP/TCP and shipped back to a HEP Capture Server such as HOMER or HEPIC for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
 
 ### Dependencies
-* Audiocodes SBC (any?)
+* Audiocodes Mediant SBC
 * NodeJS 10.x+ and paStash need to be installed before execution
 
 ###### Limitations / TODO
