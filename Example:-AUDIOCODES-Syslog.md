@@ -65,7 +65,9 @@ Parameters for `app_audiocodes`:
 * `qos`: Enable emulation of HEP QoS logs. Default : false.
 * `debug`: Enable debug logs. Default : false.
 
-For full documentation see: https://github.com/sipcapture/paStash/blob/next/plugins/filters/app_audiocodes/app_audiocodes.md
+For full documentation consult our [wiki](https://github.com/sipcapture/paStash/blob/next/plugins/filters/app_audiocodes/app_audiocodes.md)
+
+
 ------
 
 #### Limitations / TODO
