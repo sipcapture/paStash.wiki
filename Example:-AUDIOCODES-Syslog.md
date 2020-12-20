@@ -40,7 +40,6 @@ output {
           host => '127.0.0.1'
           port => 9063
           hep_id => 2222
-          hep_type => 1
         }
   }
 }
