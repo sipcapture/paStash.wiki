@@ -58,6 +58,7 @@ To configure as a service, please follow [this guide](https://github.com/sipcapt
 
 #### Limitations / TODO
 * [x] Parse SIP messages split across different syslog events
+* [ ] Parse [Media Reports page 353](https://www.audiocodes.com/media/10312/ltrt-41548-mediant-software-sbc-users-manual-ver-66.pdf) to HEP RTP reports
 * [ ] Use Timestamp from event tail _(is time UTC?)_
 * [ ] Convert SBC Realm names to IP:PORT _(any events?)_
 * [ ] Convert non SIP logs to HEP 100 _(correlation?)_
