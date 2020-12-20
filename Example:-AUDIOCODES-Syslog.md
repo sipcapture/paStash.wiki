@@ -54,7 +54,7 @@ pastash --config_file=/path/to/pastash_sonus.conf
 To configure as a service, please follow [this guide](https://github.com/sipcapture/paStash/wiki/pastash-service#running-as-node-service)
 
 #### Options
-Parameters:
+Parameters for `app_audiocodes`:
 
 * `correlation_hdr`: SIP Header to use for correlation IDs. Default : false.
 * `correlation_contact`: Auto-Extract correlation from Contact x-c. Default : false.
@@ -65,6 +65,7 @@ Parameters:
 * `qos`: Enable emulation of HEP QoS logs. Default : false.
 * `debug`: Enable debug logs. Default : false.
 
+For full documentation see: https://github.com/sipcapture/paStash/blob/next/plugins/filters/app_audiocodes/app_audiocodes.md
 ------
 
 #### Limitations / TODO
