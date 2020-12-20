@@ -56,13 +56,13 @@ To configure as a service, please follow [this guide](https://github.com/sipcapt
 #### Options
 Parameters for `app_audiocodes`:
 
-* `correlation_hdr`: SIP Header to use for correlation IDs. Default : false.
-* `correlation_contact`: Auto-Extract correlation from Contact x-c. Default : false.
+* `autolocal`: Enable detection of Local SBC IP from logs. Default : false.
 * `localip`: Replacement IP for SBC Aliases. Default : 127.0.0.1.
 * `localport`: Replacement port for SBC Aliases. Default : 5060.
-* `autolocal`: Enable detection of Local SBC IP from logs. Default : false.
 * `logs`: Enable emulation of HEP 100 logs. Default : false.
-* `qos`: Enable emulation of HEP QoS logs. Default : false.
+* `qos`: Enable emulation of HEP QoS logs. Default : true.
+* `correlation_hdr`: SIP Header to use for correlation IDs. Default : false.
+* `correlation_contact`: Auto-Extract correlation from Contact x-c. Default : false.
 * `debug`: Enable debug logs. Default : false.
 
 For full instructions consult the [plugin documentation](https://github.com/sipcapture/paStash/blob/next/plugins/filters/app_audiocodes/app_audiocodes.md)
