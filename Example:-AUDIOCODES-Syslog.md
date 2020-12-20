@@ -71,9 +71,10 @@ For full instructions consult the [plugin documentation](https://github.com/sipc
 ------
 
 #### Limitations / TODO
+* [x] Correlate SID to Call-IDs for SIP, Logs, QoS events
 * [x] Parse SIP messages split across different syslog events
-* [ ] Parse [Media Reports page 353](https://www.audiocodes.com/media/10312/ltrt-41548-mediant-software-sbc-users-manual-ver-66.pdf) to HEP RTP reports
+* [x] Parse [Media Reports page 353](https://www.audiocodes.com/media/10312/ltrt-41548-mediant-software-sbc-users-manual-ver-66.pdf) to HEP RTP reports
+* [x] Autodetect SBC IP:PORT _(experimental)_
+* [x] Convert non SIP logs to HEP 100 _(correlation?)_
 * [ ] Use Timestamp from event tail _(is time UTC?)_
-* [ ] Convert SBC Realm names to IP:PORT _(any events?)_
-* [ ] Convert non SIP logs to HEP 100 _(correlation?)_
 
