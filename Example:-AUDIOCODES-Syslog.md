@@ -15,9 +15,9 @@ This example recipe parse, reassemble and convert Audiocodes SBC logs back into 
 
 ## PaStash Recipe
 
-* `syslog` input on port `9514`
-* `audiocodes` filter to parse TRC events
-* `hep` output to port `9063`
+* `syslog` input on port `514`
+* `audiocodes` filter to parse syslog events
+* `hep` output to port `9060`
 
 Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.conf`
 
@@ -38,7 +38,7 @@ output {
   if [rcinfo] != 'undefined' {
         hep {
           host => '127.0.0.1'
-          port => 9063
+          port => 9060
           hep_id => 2222
         }
   }
