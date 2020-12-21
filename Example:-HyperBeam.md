@@ -46,5 +46,8 @@ output {
 ```
 pastash --config_file=/tmp/receiver.conf
 ```
-##### Try
+##### Try it! 
 Type something in the sender console and you should see corresponding events on the receiver. Voila'!
+
+
+--------------
