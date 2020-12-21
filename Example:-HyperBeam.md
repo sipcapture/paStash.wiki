@@ -47,7 +47,9 @@ output {
 pastash --config_file=/tmp/receiver.conf
 ```
 ##### :bell: Try it! 
-Type something in the sender console and you should see corresponding events on the receiver. Voila'!
+Type something in the sender console and you should see corresponding events on the receiver. Et Voila'!
+
+Next: use it to create a decentralized, p2p log and event distribution with a simple key exchange 🚀 
 
 
 --------------
