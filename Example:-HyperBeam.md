@@ -1,0 +1,50 @@
+<img src="https://hypercore-protocol.org/images/hypercore-protocol.png" width=200>
+
+### Decentralized paStash with HyperBeam
+[Hyperbeam](https://github.com/mafintosh/hyperbeam) is a 1-1 end-to-end encrypted internet pipe powered by [Hyperswarm](https://github.com/hyperswarm/hyperswarm) and Noise.
+
+In this decentralized tracing example, we'll use **Hyperbeam** for two **paStash** instances to discover each other and exchange encrypted data pipes.
+
+_Bonus: The pipe can contain anything paStash can handle!_
+
+#### Install
+Install pastash and the required plugin on two separate systems:
+```
+npm install -g @pastash/pastash @pastash/input_hyperbeam @pastash/output_hyperbeam
+```
+#### Example
+Create a recipe on the sender and receiver, sharing the same hyper key.
+
+##### Sender
+```
+input {
+  stdin {}
+}
+
+output {
+  hyperbeam {
+    path => supersecretkeyword
+  }
+}
+```
+```
+pastash --config_file=/tmp/sender.conf
+```
+
+##### Receiver
+```
+input {
+  hyperbeam {
+    path => supersecretkeyword
+  }
+}
+
+output {
+  stdout {}
+}
+```
+```
+pastash --config_file=/tmp/receiver.conf
+```
+##### Try
+Type something in the sender console and you should see corresponding events on the receiver. Voila'!
