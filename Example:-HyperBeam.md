@@ -5,17 +5,17 @@
 
 In this decentralized tracing example, we'll use **Hyperbeam** for two **paStash** instances to discover each other and exchange encrypted data pipes.
 
-_Bonus: The pipe can contain anything paStash can handle!_
+_Bonus: The secure pipe can handle anything paStash can handle!_  :lock:
 
-#### Install
+#### :wrench: Install
 Install pastash and the required plugin on two separate systems:
 ```
 npm install -g @pastash/pastash @pastash/input_hyperbeam @pastash/output_hyperbeam
 ```
-#### Example
+#### :round_pushpin: Example
 Create a recipe on the sender and receiver, sharing the same hyper key.
 
-##### Sender
+##### :loudspeaker: Sender
 ```
 input {
   stdin {}
@@ -31,7 +31,7 @@ output {
 pastash --config_file=/tmp/sender.conf
 ```
 
-##### Receiver
+##### :radio: Receiver
 ```
 input {
   hyperbeam {
@@ -46,7 +46,7 @@ output {
 ```
 pastash --config_file=/tmp/receiver.conf
 ```
-##### Try it! 
+##### :bell: Try it! 
 Type something in the sender console and you should see corresponding events on the receiver. Voila'!
 
 
