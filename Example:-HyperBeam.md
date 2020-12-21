@@ -3,7 +3,7 @@
 ### Decentralized paStash with HyperBeam
 [Hyperbeam](https://github.com/mafintosh/hyperbeam) is a 1-1 end-to-end encrypted internet pipe powered by [Hyperswarm](https://github.com/hyperswarm/hyperswarm) and Noise.
 
-In this decentralized tracing example, we'll use **Hyperbeam** for two **paStash** instances to discover each other and exchange peer-to-peer encrypted bidirectional secure data pipes.
+In this decentralized tracing example, we'll use **Hyperbeam** for two **paStash** instances to discover each other using DHT, securely connect and exchange peer-to-peer encrypted bidirectional data pipes.
 
 _Bonus: The secure pipe can handle anything paStash can handle!_  :lock:
 
