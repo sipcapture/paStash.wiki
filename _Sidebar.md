@@ -10,7 +10,7 @@
   * [ZeroMQ](https://github.com/sipcapture/paStash/wiki/Example:-File-to-ZMQ)
   * [AMQP](https://github.com/sipcapture/paStash/wiki/Example:-File-to-AMQP)
   * [NSQ](https://github.com/sipcapture/paStash/wiki/Example:-Stdin-to-NSQ)
-  * [HyperCore](https://github.com/sipcapture/paStash/wiki/Example:-HyperBeam)
+  * [HyperBeam](https://github.com/sipcapture/paStash/wiki/Example:-HyperBeam)
 
 ##### Logging
   * [LOKI](https://github.com/sipcapture/paStash/wiki/Example:-Loki)
