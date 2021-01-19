@@ -14,13 +14,13 @@ This example recipe parse, reassemble and convert Audiocodes SBC logs back into 
 ```
 # sudo npm install --unsafe-perm -g @pastash/pastash @pastash/filter_app_audiocodes
 ```
-_NOTE: Since UDP is the only transport, paStash should be deployed in close network proximity of the SBC!_
 
 
 ## SBC Settings
 
 ![image](https://user-images.githubusercontent.com/1423657/105026528-eae8b400-5a4e-11eb-8924-8dd2a744174a.png)
 
+_NOTE: Since UDP is the only transport, paStash should be deployed in close network proximity of the SBC!_
 
 ## PaStash Recipe
 
