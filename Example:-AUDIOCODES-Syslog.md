@@ -55,6 +55,7 @@ output {
 ```
 
 ## PaStash Recipe for multiple SBCs
+When dealing with multiple SBCs/IPs span multiple profiles w/ tags = Thanks @os11k for contributing this example!
 ```
 input {
   udp {
