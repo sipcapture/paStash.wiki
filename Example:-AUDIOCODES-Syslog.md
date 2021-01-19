@@ -5,6 +5,8 @@ This example recipe parse, reassemble and convert Audiocodes SBC logs back into 
 
 ### Dependencies
 * Audiocodes Mediant SBC
+  * 7.20A.260.012
+  * 7.20A.256.511
 * NodeJS 10.x+ and paStash need to be installed before execution
 
 
