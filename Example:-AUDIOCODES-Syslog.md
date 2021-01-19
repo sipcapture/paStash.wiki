@@ -13,6 +13,11 @@ This example recipe parse, reassemble and convert Audiocodes SBC logs back into 
 # sudo npm install --unsafe-perm -g @pastash/pastash @pastash/filter_app_audiocodes
 ```
 
+## SBC Settings
+
+![image](https://user-images.githubusercontent.com/1423657/105026528-eae8b400-5a4e-11eb-8924-8dd2a744174a.png)
+
+
 ## PaStash Recipe
 
 * `syslog` input on port `514`
@@ -23,7 +28,7 @@ Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.co
 
 ```
 input {
-  tcp {
+  udp {
     host => 0.0.0.0
     port => 514
     type => syslog
