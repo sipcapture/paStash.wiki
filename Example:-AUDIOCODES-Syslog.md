@@ -54,6 +54,53 @@ output {
 }
 ```
 
+## PaStash Recipe for multiple SBCs
+```
+input {
+  udp {
+    host => 0.0.0.0
+    port => 10514
+    type => syslog
+    tags => ["10514"]
+  }
+  udp {
+    host => 0.0.0.0
+    port => 10515
+    type => syslog
+    tags => ["10515"]
+  }
+}
+
+filter {
+  if "10514" in [tags] {
+  app_audiocodes {
+    debug => true
+    autolocal => true
+    qos => true
+    localip => 1.2.3.4
+  }
+  }
+  if "10515" in [tags] {
+  app_audiocodes {
+    debug => true
+    autolocal => true
+    qos => true
+    localip => 5.6.7.8
+  }
+  }
+
+}
+
+output {
+  if [rcinfo] != 'undefined' {
+        hep {
+          host => '10.182.151.163'
+          port => 9060
+          hep_id => 100
+        }
+  }
+}
+```
 
 ## Usage
 ```
