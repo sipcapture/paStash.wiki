@@ -23,7 +23,7 @@ Save the following recipe to a readable location, ie: `/path/to/pastash_sonus.co
 
 ```
 input {
-  udp {
+  tcp {
     host => 0.0.0.0
     port => 514
     type => syslog
