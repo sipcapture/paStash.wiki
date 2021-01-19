@@ -3,7 +3,7 @@
 ## AUDIOCODES Syslog
 This example recipe parse, reassemble and convert Audiocodes SBC logs back into IP/SIP/HEP types, received as Syslog UDP/TCP and shipped back to a HEP Capture Server such as HOMER or HEPIC for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
 
-### Dependencies
+#### Dependencies
 * Audiocodes Mediant SBC
   * 7.20A.260.012 _(or lower)_
   * 7.20A.256.511 _(or higher)_
@@ -14,6 +14,8 @@ This example recipe parse, reassemble and convert Audiocodes SBC logs back into 
 ```
 # sudo npm install --unsafe-perm -g @pastash/pastash @pastash/filter_app_audiocodes
 ```
+_NOTE: Since UDP is the only transport, paStash should be deployed in close network proximity of the SBC!_
+
 
 ## SBC Settings
 
