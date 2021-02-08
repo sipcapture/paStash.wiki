@@ -30,6 +30,7 @@
   * [SONUS SBC Logs](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Logs)
   * [SONUS SESM Logs](https://github.com/sipcapture/paStash/wiki/Example:SESM-Logs)
   * [AUDIOCODES Logs](https://github.com/sipcapture/paStash/wiki/Example:-AUDIOCODES-Syslog)
+  * [CISCO ISR Logs](https://github.com/sipcapture/paStash/wiki/Example:-CISCO-Syslog)
   * [RTPProxy Logs](https://github.com/sipcapture/paStash/wiki/Example:-RTPProxy-Logs)
   * [OpenSIPS/Kamailio CDRs](https://github.com/sipcapture/paStash/wiki/Example:-SER-CDRS-to-HEP)
   * [GENERIC CSV CDRs](https://github.com/sipcapture/paStash/wiki/Example:-CDR-to-HEP)
