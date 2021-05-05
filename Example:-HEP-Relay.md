@@ -3,7 +3,7 @@ Pastash can be leveraged as a simple stateless HEP UDP/TCP Switch and Multi-Plex
 
 #### Installation
 ```
-# sudo npm install -g pastash/@pastash
+# sudo npm install -g @pastash/pastash
 ```
 
 #### Recipes
