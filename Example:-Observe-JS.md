@@ -12,8 +12,8 @@ npm install -g @pastash/pastash @pastash/output_loki
 ```
 
 ## Pastash Recipe
-The following recipe will provide a websocket receiver for observeRTC statistics on port `9090`. 
-Create and store this on your filesystem, ie: `/some/path/to/pastash.conf`
+The following recipe will provide a websocket receiver for observeRTC statistics on port `9090` and shipping to Grafana Loki
+Create and store this on your filesystem, ie: `/some/path/to/pastash.conf` and add in your `grafana` account details:
 ```
 input {
   ws {
@@ -27,23 +27,12 @@ filter {
 }
 
 output {
-  stdout{}
-  file {
-      path => "/tmp/rtc.log"
-  }
-}
-```
-
-This recipe will dump everything to console/file - once you're confident it works, connect to Loki by swapping the `output` config:
-
-```
-output {
   loki {
     basic_auth_password => "some_very_secure_password_hash_here"
     basic_auth_user => "1234"
     host => "logs-us-west1.grafana.net"
     port => 80
-    path => "/loki/api/v1/push"
+    path => "/api/prom/push"
   }
 }
 ```
