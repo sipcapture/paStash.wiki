@@ -68,3 +68,13 @@ docker run -it --rm \
 ```
 
 ... et voila'! Your data is ready to go anywhere.
+
+## Loki Queries
+#### Inbound packetsLost
+```
+avg_over_time({ws_port="9090"} | json packetsLost="receiverStats.inboundRTPStats[0].packetsLost" | __error__="" | packetsLost != "" | unwrap packetsLost[5m]) by (browserId)
+```
+#### Inbound Jitter
+```
+avg_over_time({ws_port="9090"} | json jitter="receiverStats.inboundRTPStats[0].jitter" | __error__="" | jitter != "" | unwrap jitter [5m]) by (browserId)
+```
