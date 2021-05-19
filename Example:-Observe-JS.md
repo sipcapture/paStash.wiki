@@ -19,6 +19,9 @@ input {
   ws {
     host => 0.0.0.0
     port => 9090
+    ssl => true
+    ssl_key => "/etc/letsencrypt/live/your.domain/privkey.pem"
+    ssl_cert => "/etc/letsencrypt/live/your.domain/cert.pem"
   }
 }
 
