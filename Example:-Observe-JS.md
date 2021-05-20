@@ -71,5 +71,7 @@ avg_over_time({ws_port="9090"} | json packetsLost="receiverStats.inboundRTPStats
 avg_over_time({ws_port="9090"} | json jitter="receiverStats.inboundRTPStats[0].jitter" | __error__="" | jitter != "" | unwrap jitter [5m]) by (browserId)
 ```
 
+<img src="https://i.imgur.com/16IX5WF.png"/>
+
 For more examples: https://grafana.com/docs/loki/latest/logql/
 
