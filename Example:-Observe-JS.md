@@ -2,7 +2,7 @@
 
 <img src="https://avatars.githubusercontent.com/u/65393979?s=200&v=4">
 
-[Observer-js](https://github.com/ObserveRTC/observer-js) can collect and stream webrtc statistics in JSON format.
+Much like rtcstats, [Observer-js](https://github.com/ObserveRTC/observer-js) can collect and stream webrtc statistics in JSON format.
 This recipe shows how to collect and use those statistics with an arbitrary backend such as Loki
 
 ## Setup
