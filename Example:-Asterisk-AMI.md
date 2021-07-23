@@ -15,8 +15,7 @@ port = 5038
 bindaddr = 0.0.0.0
 webenabled = no
 
-; Each user has a section labeled with the username
-; so this is the section for the user named "mark"
+; set read level to security
 [admin]
 secret = admin;
 ; read options: system, security, call, log, verbose, command, agent, user, all
