@@ -1,7 +1,7 @@
 paStash
 ====
 
-<img src="http://i.imgur.com/wYjsCqz.png"/>
+<img src="http://i.imgur.com/wYjsCqz.png"/> 
 
 What is it ?
 ---
