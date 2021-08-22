@@ -9,7 +9,7 @@ Install paStash and any required plugin:
 ```
 
 ### Recipe
-Deploy your recipe and start parsing logs. Tags can be customized by modifying the regex filter.
+Deploy your recipe configuration anywhere on your filesystem. Tags can be customized by modifying the regex filter.
 ```
 input {
   file {
@@ -46,3 +46,12 @@ output {
 #### Regex 
 The regex parser can be adapted and [tested using regex101](https://regex101.com/r/urUSaR/1)
 
+
+### Run
+Start paStash using your recipe:
+```
+# pastash --config_file=/path/to/pastash.conf
+```
+
+
+<img src="https://i.imgur.com/Cn6xHss.png" />
