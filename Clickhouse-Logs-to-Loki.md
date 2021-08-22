@@ -23,7 +23,7 @@ filter {
   }
   regex {
     regex => /(\d{4}[.]\d{2}[.]\d{2}[ ]\d{2}[:]\d{2}[:]\d{2}\.\d{1,6}) \[ (\d.*) \] \{.*\} \<(.*)\> (?:(.*): Code: (\d{2}))?/
-    fields => ['@timestamp',pid,level,call,code]
+    fields => ['@timestamp',pid,level,function,code]
     regex_flags => m
   }
   omit {
@@ -42,3 +42,7 @@ output {
 }
 
 ```
+
+#### Regex 
+The regex parser can be adapted and [tested using regex101](https://regex101.com/r/urUSaR/1)
+
