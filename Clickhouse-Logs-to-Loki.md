@@ -9,7 +9,7 @@ Install paStash and any required plugin:
 ```
 
 ### Recipe
-Deploy your recipe and start parsing logs:
+Deploy your recipe and start parsing logs. Tags can be customized by modifying the regex filter.
 ```
 input {
   file {
@@ -22,9 +22,12 @@ filter {
     start_line_regex => /^\d{4}.\d{2}.\d{2}/
   }
   regex {
-    regex => /(\d{4}[.]\d{2}[.]\d{2}[ ]\d{2}[:]\d{2}[:]\d{2}\.\d{1,6}) \[ (\d.*) \] \{(.*)\} \<(.*)\>/
-    fields => ['@timestamp',pid,uuid,level]
+    regex => /(\d{4}[.]\d{2}[.]\d{2}[ ]\d{2}[:]\d{2}[:]\d{2}\.\d{1,6}) \[ (\d.*) \] \{.*\} \<(.*)\> (?:(.*): Code: (\d{2}))?/
+    fields => ['@timestamp',pid,level,call,code]
     regex_flags => m
+  }
+  omit {
+    blacklist => ['@timestamp','@version','path','host']
   }
 }
 
