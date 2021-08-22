@@ -53,5 +53,7 @@ Start paStash using your recipe:
 # pastash --config_file=/path/to/pastash.conf
 ```
 
+### Grafana
+Use Grafana `Explore` to access your data through the Loki API
 
 <img src="https://i.imgur.com/Cn6xHss.png" />
