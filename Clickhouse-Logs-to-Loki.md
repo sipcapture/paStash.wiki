@@ -11,7 +11,11 @@ Install paStash and any required plugin:
 ```
 
 ### Recipe
-Deploy your recipe configuration anywhere on your filesystem. Tags can be customized by modifying the regex filter.
+Deploy your recipe configuration anywhere on your filesystem. Extracted tags can be customized by modifying the regex filter. 
+
+Output can be either [Loki](https://grafana.com/docs/loki) or [cLoki](https://github.com/lmangani/cLoki)
+
+
 ```
 input {
   file {
@@ -59,3 +63,6 @@ Start paStash using your recipe:
 Use Grafana `Explore` to access your data through the Loki API
 
 <img src="https://i.imgur.com/Cn6xHss.png" />
+
+### 100% Clickhouse
+For a pure clickhouse experience, swap `loki` with [cloki](https://github.com/lmangani/cLoki)
