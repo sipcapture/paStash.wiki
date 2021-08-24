@@ -2,10 +2,16 @@
 
 # Clickhouse Log Processing
 
-The following recipe will parse the default `clickhouse-server.log` multi-line format and output `loki` formatted logs
+The following recipe will parse the default `clickhouse-server.log` multi-line format and output `loki` formatted and tagged logs
+
+### Requirements
+- Node 12.x or higher
+- [cloki](https://github.com/lmangani/cLoki) or Grafana Loki
+- Clickhouse Server _(or cluster)_
+- Logs of logs!
 
 ### Setup
-Install paStash and any required plugin:
+Install paStash and any required plugin using `npm`:
 ```
 # npm install -g @pastash/pastash @pastash/output_loki
 ```
@@ -63,6 +69,3 @@ Start paStash using your recipe:
 Use Grafana `Explore` to access your data through the Loki API
 
 <img src="https://i.imgur.com/Cn6xHss.png" />
-
-### 100% Clickhouse
-For a pure clickhouse experience, swap `loki` with [cloki](https://github.com/lmangani/cLoki)
