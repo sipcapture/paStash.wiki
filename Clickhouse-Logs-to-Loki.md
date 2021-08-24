@@ -1,4 +1,6 @@
-# Clickhouse Logs
+<img src="https://clickhouse.tech/images/logo.png" width=150 />
+
+# Clickhouse Log Processing
 
 The following recipe will parse the default `clickhouse-server.log` multi-line format and output `loki` formatted logs
 
