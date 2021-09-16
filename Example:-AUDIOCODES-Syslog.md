@@ -79,6 +79,7 @@ filter {
     autolocal => true
     qos => true
     localip => 1.2.3.4
+    ini => '/path/to/10514.ini'
   }
   }
   if "10515" in [tags] {
@@ -87,6 +88,7 @@ filter {
     autolocal => true
     qos => true
     localip => 5.6.7.8
+    ini => '/path/to/10515.ini'
   }
   }
 
