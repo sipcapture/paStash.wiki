@@ -3,9 +3,7 @@
 ### Decentralized paStash with Matrix
 [Matrix](https://matrix.org) is an open network for secure, decentralized communication.
 
-In this example we'll use **Matrix** for two **paStash** instances to discover each other using Matrix rooms to securely connect and exchange data.
-
-_Bonus: The secure pipe can handle anything paStash can handle!_  :lock:
+In this example we'll use **Matrix** for two **paStash** instances using Matrix rooms to securely connect and exchange data, with optional e2e encryption :lock:
 
 #### :wrench: Install
 Install pastash and the required plugin on two separate systems:
