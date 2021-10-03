@@ -62,3 +62,19 @@ output {
 That's it - your events are sitting in Loki ready to be queried and used creatively!
 
 <img src="https://i.imgur.com/5QIOIkO.png" />
+
+
+#### Filter Logs
+Let's try a filter to quickly find all events with `type 32` and `video` media type:
+```
+{emitter="MyJanusInstance"} | json | type="32" | event_media="video"
+```
+<img src="https://i.imgur.com/R4mjvR9.png" />
+
+#### Chart from Logs!
+Let's extract a metric from our filtered logs and render it. How many `packets sent` did we log?
+```
+avg_over_time({emitter="MyJanusInstance"} | json | type="32" | event_media="video" | unwrap event_packets_sent[1s]) by (type)
+```
+<img src="https://i.imgur.com/LHSrxZQ.png" />
+
