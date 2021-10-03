@@ -61,9 +61,11 @@ output {
 ```
 
 ### Use it
-That's it - your events are sitting in Loki ready to be queried and used creatively!
+*That's it!* - your events are now sitting in cLoki ready to be queried and used creatively using Grafana.
 
-* Logs are not indexed (cheap) and can be found by `Labels` _(fingerprints)_ and filtered/transformed by pipelines and extracted `Tags`
+Remember: 
+
+* Logs are not indexed _(cheap)_ and can be found by `Labels` _(fingerprints)_ or filtered/transformed by pipelines using extracted `Tags`
 
 <img src="https://i.imgur.com/5QIOIkO.png" />
 
