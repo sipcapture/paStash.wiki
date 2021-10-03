@@ -78,8 +78,12 @@ Let's try a filter to quickly find all events with `type 32` and `video` media t
 ```
 <img src="https://i.imgur.com/R4mjvR9.png" />
 
+```json
+{"mid":"v1","mindex":1,"media":"video","base":90000,"rtt":0,"lost":0,"lost-by-remote":0,"jitter-local":0,"jitter-remote":0,"in-link-quality":0,"in-media-link-quality":0,"out-link-quality":100,"out-media-link-quality":100,"packets-received":0,"packets-sent":173,"bytes-received":0,"bytes-sent":87513,"bytes-received-lastsec":0,"bytes-sent-lastsec":7368,"nacks-received":0,"nacks-sent":0,"retransmissions-received":0}
+```
+
 #### Synthetic Timeseries extraction from Logs!
-Let's extract a metric from our filtered logs and render it. How many `packets sent` did we log?
+We're now ready to extract any metric from our filtered logs and render it magically. How many `packets sent` did we log?
 ```
 avg_over_time({emitter="MyJanusInstance"} | json | type="32" | event_media="video" | unwrap event_packets_sent[1s]) by (type)
 ```
