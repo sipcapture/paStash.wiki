@@ -3,7 +3,9 @@
 # Janus Event Handlers [link](https://janus.conf.meetecho.com/docs/eventhandlers.html)
 > Just like media and transport plugins, Event Handlers plugins in Janus themselves, meaning their modular nature allows for extensibility. When enabling Event handlers, Janus and other plugins generate real-time events related to several different aspects that may be happening during its lifetime: these events are then passed to all the available event handler plugins, plugins that can then decide to do with these events whatever they want. They might choose to store these events somehow, aggregate, dump or process them, format and send them to an external application, and so on.
 
-PaStash love Janus Events! This recipe shows how to handle them with a minimalistic approach for storage in cLoki or Loki.
+:heart: PaStash love Janus Events! _(and any JSON payload)_ 
+
+This recipe shows how to handle unstructured objects such as the Janus events with a minimalistic, schemaless and index-less approach for storage in [cLoki](https://github.com/lmangani/cloki) or Loki using tags and pipelining functions.
 
 ### Settings
 Configure `janus.eventhandler.sampleevh.cfg` to use paStash as event receiver:
