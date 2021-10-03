@@ -21,7 +21,7 @@ Configure paStash to receive and handle the events send by your Janus instance(s
 # Read Janus events from existing files or in realtime - or both!
 input {
   file {
-    path => "/opt/janus.log"
+    path => "/var/log/janus.log"
     start_index => 0
   }
   http {
