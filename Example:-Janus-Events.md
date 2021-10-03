@@ -65,19 +65,20 @@ output {
 
 Remember: 
 
-* Logs are not indexed _(cheap)_ and can be found by `Labels` _(fingerprints)_ or filtered/transformed by pipelines using extracted `Tags`
+* Logs are not indexed _(cheap)_ 
+* Events can be found using `Labels` _(fingerprints)_ and filtered/transformed by pipelines using extracted `Tags`
 
 <img src="https://i.imgur.com/5QIOIkO.png" />
 
 
-#### Filter Logs
+#### Filter Logs w/ JSON Parsing & Filtering
 Let's try a filter to quickly find all events with `type 32` and `video` media type:
 ```
 {emitter="MyJanusInstance"} | json | type="32" | event_media="video"
 ```
 <img src="https://i.imgur.com/R4mjvR9.png" />
 
-#### Chart from Logs!
+#### Synthetic Timeseries extraction from Logs!
 Let's extract a metric from our filtered logs and render it. How many `packets sent` did we log?
 ```
 avg_over_time({emitter="MyJanusInstance"} | json | type="32" | event_media="video" | unwrap event_packets_sent[1s]) by (type)
