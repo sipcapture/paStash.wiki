@@ -63,6 +63,8 @@ output {
 ### Use it
 That's it - your events are sitting in Loki ready to be queried and used creatively!
 
+* Logs are not indexed (cheap) and can be found by `Labels` _(fingerprints)_ and filtered/transformed by pipelines and extracted `Tags`
+
 <img src="https://i.imgur.com/5QIOIkO.png" />
 
 
