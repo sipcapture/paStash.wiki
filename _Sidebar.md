@@ -38,4 +38,5 @@
   * [GENERIC CSV CDRs](https://github.com/sipcapture/paStash/wiki/Example:-CDR-to-HEP)
   * [HEPIC HSP CDRs](https://github.com/sipcapture/paStash/wiki/Example:-HEPIC-HSP#hepic-hsp-cdr)
   * [HEPIC HSP Stats](https://github.com/sipcapture/paStash/wiki/Example:-HEPIC-HSP#hepic-hsp-stats)
+  * [JANUS EVENTS](https://github.com/sipcapture/paStash/wiki/Example:-Janus-Events)
   * [HEP Relay](https://github.com/sipcapture/paStash/wiki/Example:-HEP-Relay)
