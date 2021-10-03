@@ -60,7 +60,7 @@ output {
 }
 ```
 
-### Use it
+### Let's LogQL!
 *That's it!* - your events are now sitting in cLoki ready to be queried and used creatively using [LogQL](https://grafana.com/docs/loki/latest/logql/) in Grafana.
 
 Remember: 
