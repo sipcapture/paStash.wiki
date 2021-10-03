@@ -61,4 +61,4 @@ output {
 ### Use it
 That's it - your events are sitting in Loki ready to be queried and used creatively!
 
-
+<img src="https://i.imgur.com/5QIOIkO.png" />
