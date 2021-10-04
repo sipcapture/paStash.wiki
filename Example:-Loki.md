@@ -11,7 +11,7 @@ Install paStash next-gen and the Loki output plugin globally using npm:
 ```
 
 #### Recipe
-In this super simple recipe we'll use the file input and loki output 
+In this super simple recipe we'll use the file input and loki output, with an optional wss socket for live logs:
 ```
 input {
   file {
@@ -43,6 +43,27 @@ output {
     host => "logs-us-west1.grafana.net"
     port => 80
     path => "/api/prom/push"
+  }
+}
+```
+
+#### Real-Time Logs via Secure WebSockets for [streaming clients](https://github.com/lmangani/webrtc-publisher-stats)
+```
+input {
+  ws {
+    host => 0.0.0.0
+    port => 5654
+    ssl => true
+    ssl_key => /etc/letsencrypt/live/host.domain.ext/privkey.pem
+    ssl_cert => /etc/letsencrypt/live/host.domain.ext/cert.pem
+  }
+}
+
+output {
+  loki {
+    host => localhost
+    port => 3100
+    path => "/loki/api/v1/push"
   }
 }
 ```
