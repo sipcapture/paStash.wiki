@@ -55,7 +55,7 @@ input {
     port => 5654
     ssl => true
     ssl_key => /etc/letsencrypt/live/host.domain.ext/privkey.pem
-    ssl_cert => /etc/letsencrypt/live/host.domain.ext/cert.pem
+    ssl_cert => /etc/letsencrypt/live/host.domain.ext/fullchain.pem
   }
 }
 
