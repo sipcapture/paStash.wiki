@@ -70,4 +70,4 @@ Use Grafana `Explore` to access your data through the Loki API
 
 <img src="https://i.imgur.com/Cn6xHss.png" />
 
-<img src="https://i.imgur.com/xZBhsoi.png />
+<img src="https://i.imgur.com/xZBhsoi.png" />
