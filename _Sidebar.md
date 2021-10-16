@@ -11,6 +11,7 @@
   * [AMQP](https://github.com/sipcapture/paStash/wiki/Example:-File-to-AMQP)
   * [NSQ](https://github.com/sipcapture/paStash/wiki/Example:-Stdin-to-NSQ)
   * [HyperBeam](https://github.com/sipcapture/paStash/wiki/Example:-HyperBeam)
+  * [HyperSwarm](https://github.com/sipcapture/paStash/wiki/Example:-HyperSwarm)
   * [Matrix](https://github.com/sipcapture/paStash/wiki/Example:-Matrix)
 
 ##### Logging
