@@ -3,7 +3,7 @@
 ### Decentralized paStash with HyperSwarm
 [Hyperswarm](https://github.com/hyperswarm/hyperswarm) powered pipes for paStash
 
-In this decentralized tracing example, we'll use **Hyperswarm** for two **paStash** instances to discover each other using the HyperSwarm DHT to securely connect and exchange data via our peer-to-peer bidirectional pipes.
+In this decentralized tracing example, we'll use **Hyperswarm** for many **paStash** instances to discover each other's streams using the HyperSwarm DHT and securely connecting and exchanging data via peer-to-peer bidirectional pipes.
 
 _Bonus: The secure pipe can handle anything paStash can handle!_  :lock:
 
@@ -48,6 +48,8 @@ pastash --config_file=/tmp/receiver.conf
 ```
 ##### :bell: Try it! 
 Type something in the sender console and you should see corresponding events on the receiver. Et Voila'!
+
+Multiple senders and receivers are chainable for `one-to-many` or `many-to-one` pipes
 
 Next: use it to create a decentralized, p2p log and event distribution with a simple key exchange 🚀 
 
