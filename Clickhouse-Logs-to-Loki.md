@@ -5,7 +5,7 @@
 The following recipe will parse the default `clickhouse-server.log` multi-line format and output `loki` formatted and tagged logs
 
 ### Requirements
-- Node 12.x or higher
+- Node 14.x or higher
 - [cloki](https://github.com/lmangani/cLoki) or Grafana Loki
 - Clickhouse Server _(or cluster)_
 - Logs of logs!
