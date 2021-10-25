@@ -34,12 +34,16 @@ filter {
     start_line_regex => /^\d{4}.\d{2}.\d{2}/
   }
   regex {
-    regex => /(\d{4}[.]\d{2}[.]\d{2}[ ]\d{2}[:]\d{2}[:]\d{2}\.\d{1,6}) \[ (\d.*) \] \{.*\} \<(.*)\> (?:(.*): Code: (\d{2}))?/
+    regex => /(\d{4}[.]\d{2}[.]\d{2}[ ]\d{2}[:]\d{2}[:]\d{2}\.\d{1,6}) \[ (\d.*) \] \{.*\} \<(.*)\> (.*?):\s(?:(.*): Code: (\d{2}))?/
     fields => ['@timestamp',pid,level,function,code]
     regex_flags => m
   }
   omit {
     blacklist => ['@timestamp','@version','path','host']
+  }
+  compute_field {
+    field => "type"
+    value => "clickhouse"
   }
 }
 
