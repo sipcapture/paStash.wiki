@@ -7,7 +7,7 @@ This example recipe parse, reassemble and convert Ribbon/Sonus SBC (TRC) logs ba
 
 ### Dependencies
 * Sonus SBC _(ie: SBC 5400)_
-* NodeJS 10.x+ and paStash need to be installed before execution
+* NodeJS 12.x+ and paStash need to be installed before execution
 
 
 #### NPM
