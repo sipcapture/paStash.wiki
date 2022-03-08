@@ -1,4 +1,4 @@
-## ZMQ
+## MQTT
 PaStash natively support MQTT (or Mosquitto) a high-performance asynchronous messaging library, aimed at use in distributed or concurrent applications without a dedicated message broker.
 
 ### Setup
