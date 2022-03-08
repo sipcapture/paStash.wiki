@@ -7,6 +7,7 @@
 * [Plugins](https://github.com/sipcapture/paStash/blob/master/README.md#plugins-list)
 
 ##### Distribution
+  * [MQTT](https://github.com/sipcapture/paStash/wiki/Example:-File-to-MQTT)
   * [ZeroMQ](https://github.com/sipcapture/paStash/wiki/Example:-File-to-ZMQ)
   * [AMQP](https://github.com/sipcapture/paStash/wiki/Example:-File-to-AMQP)
   * [NSQ](https://github.com/sipcapture/paStash/wiki/Example:-Stdin-to-NSQ)
