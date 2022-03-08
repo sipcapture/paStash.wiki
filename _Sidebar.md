@@ -16,7 +16,7 @@
   * [Matrix](https://github.com/sipcapture/paStash/wiki/Example:-Matrix)
 
 ##### Logging
-  * [LOKI](https://github.com/sipcapture/paStash/wiki/Example:-Loki)
+  * [LOKI-LogQL](https://github.com/sipcapture/paStash/wiki/Example:-Loki)
 
 ##### Examples
   * [HTTP -> HTTP](https://github.com/sipcapture/paStash/wiki/Example:-HTTP-relay)
