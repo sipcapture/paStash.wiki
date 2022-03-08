@@ -17,6 +17,8 @@ grouping = no
 backend = http://localhost:8090
 ```
 
+> MQTT and AMQP methods are also supported
+
 ### Setup
 ```
 # npm install -g @pastash/pastash @pastash/output_loki @pastash/input_mqtt
