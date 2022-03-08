@@ -30,6 +30,10 @@ input {
     host => 127.0.0.1
     port => 8090
   }
+  mqtt {
+    address => ["mqtt://broker.hivemq.com"]
+    topic => janus1234
+  }
 }
 
 # Filter json events, use the real timestamp and extract tags of choice
