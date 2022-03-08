@@ -17,6 +17,11 @@ grouping = no
 backend = http://localhost:8090
 ```
 
+### Setup
+```
+# npm install -g @pastash/pastash @pastash/output_loki @pastash/input_mqtt
+```
+
 ### Recipe
 Configure paStash to receive and handle the events send by your Janus instance(s):
 ```
