@@ -1,5 +1,5 @@
 # HEP Relay
-Pastash can be leveraged as a simple stateless HEP UDP/TCP Switch and Multi-Plexer.
+Pastash can be leveraged as a simple stateless HEP UDP/TCP Forwarded and Multi-Plexer.
 
 #### Installation
 ```
