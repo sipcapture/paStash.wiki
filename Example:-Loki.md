@@ -19,6 +19,13 @@ input {
   }
 }
 
+filter {
+  compute_field {
+    field => type
+    value => "my_logs"
+  }
+}
+
 output {
   loki {
     host => localhost
