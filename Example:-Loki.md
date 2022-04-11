@@ -75,6 +75,33 @@ output {
 }
 ```
 
+#### Scraping Prometheus endpoints to cLoki metrics
+```
+input {
+  prom_scraper {
+    url => "http://prometheus.app/metrics"
+    interval => 5000
+    flat => true
+  }
+}
+
+filter {
+  compute_field {
+    field => type
+    value => "prometheus"
+  }
+}
+
+output {
+  stdout {}
+  loki {
+    host => localhost
+    port => 3100
+    path => "/loki/api/v1/push"
+  }
+}
+```
+
 Once ready, save to your preferred location _(ie: /etc/pastash_loki.json)_
 
 #### Usage
