@@ -17,7 +17,7 @@ grouping = no
 backend = http://localhost:8090
 ```
 
-> MQTT and AMQP methods are also supported
+Make sure grouping is **not** enabled. MQTT and AMQP methods are also supported.
 
 ### Setup
 ```
