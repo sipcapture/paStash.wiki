@@ -50,6 +50,7 @@ output {
     host => "logs-us-west1.grafana.net"
     port => 80
     path => "/api/prom/push"
+    partition_id => "ABC123"
   }
 }
 ```
