@@ -39,20 +39,11 @@ filter {
 
 output {
   stdout {}
-  elasticsearch {
-    index_prefix => 'cdr_#{gid}'
-    data_type => 'cdr'
-    host => localhost
-    port => 9200
-    bulk_limit => 200
-    bulk_timeout => 100
-  }
-  splunk {
-    token => "your-token-here"
-    splunk_url => "https://input-xxx.cloud.splunk.com:8088/services/collector/event"
-  }
 }
 ```
+
+This example will not actually send anything. Add your preferred delivery method to the output block.
+
 ### Run
 ```
 ./bin/pastash --config_file=/path/to/pastash_hsp.conf
