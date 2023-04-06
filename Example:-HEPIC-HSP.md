@@ -61,7 +61,6 @@ output {
 ./bin/pastash --config_file=/path/to/pastash_hsp.conf
 ```
 
-<!--
 ### Output Sample
 ```
 [STDOUT] {
@@ -132,6 +131,7 @@ output {
 
 ```
 
+<!--
 
 ```
 filter {
@@ -152,6 +152,7 @@ filter {
 ```
 -->
 
+<!--
 ----------
 
 # HEPIC HSP Stats
@@ -266,6 +267,8 @@ output {
 ```
 -->
 
+<!--
+
 # Family Meal: Local + Remote CDR & Stats
 
 <img src="https://i.imgur.com/1ae1qEF.png" />
@@ -280,3 +283,5 @@ forever start pastash --config_file=/opt/pastash/etc/hsp_cdr.conf
 forever start pastash --config_file=/opt/pastash/etc/hsp_fork.conf
 forever start pastash --config_file=/opt/pastash/etc/hsp_stats.conf
 ```
+
+-->
