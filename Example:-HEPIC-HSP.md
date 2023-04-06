@@ -44,6 +44,18 @@ output {
 
 This example will not actually send anything. Add your preferred delivery method to the output block.
 
+```
+output {
+  stdout {}
+  kafka{
+    topic => "hepic"
+    kafkaHost => "some_url_here"
+    debug => true
+  }
+}
+ 
+```
+
 ### Run
 ```
 ./bin/pastash --config_file=/path/to/pastash_hsp.conf
