@@ -5,12 +5,12 @@ The ```hsp``` paStash module implements support for decoding its bencode-style f
 #### Installation
 ##### npm
 ```
-# sudo npm install -g @pastash/pastash @pastash/filter_app_hsp
+# sudo npm install -g @pastash/pastash
 ```
 
 In case of permission errors, use the following override command:
 ```
-# sudo npm install --unsafe-perm -g @pastash/pastash @pastash/filter_app_hsp
+# sudo npm install -g @pastash/pastash
 ```
 
 
@@ -21,6 +21,7 @@ enable = true
 callonly = true
 host = 127.0.0.1
 port = 18909
+websocket = true
 ```
 
 ## Collector Recipe
@@ -28,19 +29,14 @@ Save the following recipe to a file: `/opt/pastash/etc/hsp_cdr.conf`
 
 ```
 input {
-  udp {
+  ws{
     host => 127.0.0.1
     port => 18909
+    path => "/ws"
   }
 }
 
 filter {
-  app_hsp {
-    default_cc => '31'
-    strip_local => '^0[1-9]'
-    strip_dialprefix => '^00'
-    strip_testuser => '^5000'
-  }
 }
 
 output {
@@ -141,13 +137,6 @@ output {
 
 ```
 filter {
-  app_hsp {
-    default_cc => '31'
-    sqlite_db => '/usr/local/hspserver/etc/prefix_data.sqlite'
-    strip_local => '^0[1-9]'
-    strip_dialprefix => '^00'
-    strip_testuser => '^5000'
-  }
   sqlite {
     db => '/path/to/peers.db'
     query => 'SELECT * from peers WHERE id=(?) limit 1;'
