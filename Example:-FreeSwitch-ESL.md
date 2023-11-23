@@ -13,6 +13,10 @@ input {
 }
 
 output {
-  stdout {}
+   hep {
+     host => '127.0.0.1'
+     port => 9060
+     hep_id => 2222
+   }
 }
 ```
