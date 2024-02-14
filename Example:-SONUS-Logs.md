@@ -33,7 +33,7 @@ input {
 }
 
 filter {
-  app_sonuslog {}
+  app_sonus {}
 }
 
 output {
@@ -43,7 +43,6 @@ output {
           host => '127.0.0.1'
           port => 9063
           hep_id => 2222
-          hep_type => 1
         }
   }
 }
@@ -55,7 +54,7 @@ If your SBC emits logs with UTC Timestamps instead of USEC strings, use the foll
 `<147> 1 2020-08-18T11:23:55.759395-04:00 kvs1-swe-1-access-b SBC ...`
 ```
 filter {
-  app_sonuslog {
+  app_sonus {
     type => 1
   }
 }
