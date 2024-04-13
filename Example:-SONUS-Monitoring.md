@@ -13,7 +13,7 @@ This example recipe can ingest SBC monitoring profile messages (Extended SIP) an
 
 #### NPM
 ```
-# sudo npm install --unsafe-perm -g @pastash/pastash
+# sudo npm install -g @pastash/pastash
 ```
 
 ## PaStash Recipe
@@ -109,7 +109,7 @@ In order for the packets to retain the correct network addresses, enable the `sr
 
 ### Validate
 
-Login to your HOMER or HEPIC instance and look for any session originating from enabled SBCs
+Login to your HOMER or HEPIC instance and look for any session originating from enabled SBCs Monitoring Profile
 
 ### Notes
 
