@@ -1,0 +1,88 @@
+<img src="https://ribboncommunications.com/themes/custom/ribbon/images/logo.png">
+
+
+
+## RIBBON/SONUS Monitoring Profile
+This example recipe can ingest SBC monitoring profile messages (Extended SIP) and extract/encapsulate messages back to a HEP Capture Server such as HOMER or HEPIC for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
+
+### Dependencies
+* Ribbon/Sonus SBC with _Monitoring Profile_ support
+* NodeJS and paStash need to be installed before execution
+
+
+#### NPM
+```
+# sudo npm install --unsafe-perm -g @pastash/pastash
+```
+
+## PaStash Recipe
+
+* `syslog` input on port `9514`
+* `sonus` filter to parse TRC events
+* `hep` output to port `9063`
+
+Save the following recipe to a readable location, ie: `/path/to/pastash_sonus_monitoring.conf`
+
+```
+input {
+    udp {
+        host => 0.0.0.0
+        port => 8002
+    }
+}
+
+filter {
+    regex {
+        regex => /srcIp: ([0-9.]+):([0-9]+)/
+        fields => [srcIp, srcPort]
+    }
+
+    regex {
+        regex => /destIP: ([0-9.]+):([0-9]+)/
+        fields => [dstIp, dstPort]
+    }
+
+    compute_field {
+        field => 'payload'
+        value => '#{message}'
+    }
+}
+
+output {
+    stdout {}
+    hep {
+        host => HEP-SERVER-ADDRESS
+        port => 9063
+        hep_id => 2233
+        hep_type => 1
+        hep_protocol => 6
+        hep_ip_family => 2
+    }
+}
+```
+
+
+
+
+### SBC Settings
+
+From your SBC management, browse to the `Monitoring Profile` from the `All` category
+
+![image](https://github.com/sipcapture/paStash/assets/1423657/be3940c0-3578-4163-be45-ee41cb2d1a95)
+
+Add a Monitoring profile pointing at the `IP`:`PORT` configured for your `HEP` paStash instance.
+
+![image](https://github.com/sipcapture/paStash/assets/1423657/af6d7e75-8f0b-462c-a0e6-a0085c76a7f9)
+
+* Save and Apply your settings
+
+#### Headers
+In order for the packets to retain the correct network addresses, enable the `srcIp` and `dstIp` headers
+
+![image](https://github.com/sipcapture/paStash/assets/1423657/c39515f3-f861-48b7-942c-6b3144da53a8)
+
+![image](https://github.com/sipcapture/paStash/assets/1423657/203adbb1-b4e7-4296-a095-ca60b732c334)
+
+* Save and Apply your settings
+
+> In case of issues adding headers, please `disable`/`enable` the monitoring profile prior to it activating 
