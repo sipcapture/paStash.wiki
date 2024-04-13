@@ -22,7 +22,7 @@ This example recipe can ingest SBC monitoring profile messages (Extended SIP) an
 * `sonus` filter to parse TRC events
 * `hep` output to port `9063`
 
-Save the following recipe to a readable location, ie: `/path/to/pastash_sonus_monitoring.conf`
+Save the following recipe to a readable location, ie: `/etc/pastash_sonus_monitoring.conf`
 
 ```
 input {
@@ -62,8 +62,25 @@ output {
 }
 ```
 
+### Run as Service
+Install `add-to-systemd` utility with npm
+```
+npm install -g add-to-systemd
+```
 
+Add a pastash service to systemd _(will start it on boot)_
+```
+add-to-systemd pastash-sonus "$(which pastash) --config_file=/etc/pastash_sonus_monitoring.conf"
+```
 
+Use systemctl to manage the service
+```
+systemctl start pastash-sonus
+```
+
+-------------
+
+![image](https://github.com/sipcapture/paStash/assets/1423657/6c3b9794-8c48-48ba-a47c-68ff76ac263b)
 
 ### SBC Settings
 
@@ -87,3 +104,14 @@ In order for the packets to retain the correct network addresses, enable the `sr
 * Save and Apply your settings
 
 > In case of issues adding headers, please `disable`/`enable` the monitoring profile prior to it activating 
+
+-------------
+
+### Validate
+
+Login to your HOMER or HEPIC instance and look for any session originating from enabled SBCs
+
+### Notes
+
+- Add precise timestamping enabling the timestamp header
+- Add and extract additional information from extra headers
