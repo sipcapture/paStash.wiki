@@ -3,9 +3,10 @@
 
 
 ## RIBBON/SONUS Monitoring Profile
-This example recipe can ingest SBC monitoring profile messages (Extended SIP) and extract/encapsulate messages back to a HEP Capture Server such as HOMER or HEPIC for use cases where encrypted communication is unavailable off-the-wire for monitoring and troubleshooting.
+This example recipe can ingest SBC monitoring profile messages (Extended SIP) and extract/encapsulate messages back to a HEP Capture Server such as HOMER or HEPIC for use cases where encrypted TLS communication is unavailable off-the-wire for monitoring and troubleshooting purposes.
 
 ### Dependencies
+* HOMER or HEPIC capture server
 * Ribbon/Sonus SBC with _Monitoring Profile_ support
 * NodeJS and paStash need to be installed before execution
 
