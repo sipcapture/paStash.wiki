@@ -30,7 +30,7 @@
   * [ASTERISK AMI](https://github.com/sipcapture/paStash/wiki/Example:-Asterisk-AMI)
   * [FREESWITCH ESL](https://github.com/sipcapture/paStash/wiki/Example:-FreeSwitch-ESL)
   * [AVAYA SM Logs](https://github.com/sipcapture/paStash/wiki/Example:-AVAYA-Logs)
-  * [RIBBON/SONUS SBC Monitoring](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Monitoring)
+  * [RIBBON SBC Monitoring](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Monitoring)
   * [SONUS SBC Logs](https://github.com/sipcapture/paStash/wiki/Example:-SONUS-Logs)
   * [SONUS SESM Logs](https://github.com/sipcapture/paStash/wiki/Example:SESM-Logs)
   * [AUDIOCODES Logs](https://github.com/sipcapture/paStash/wiki/Example:-AUDIOCODES-Syslog)
